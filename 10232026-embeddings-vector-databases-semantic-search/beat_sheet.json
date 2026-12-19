@@ -1,0 +1,822 @@
+{
+  "metadata": {
+    "title": "Embeddings + Vector Databases + Semantic Search",
+    "slug": "embeddings-vector-databases-semantic-search",
+    "brand": "sanjiv",
+    "channel": "sanjiv",
+    "engine": "kokoro",
+    "voice_kokoro": "am_onyx",
+    "folderLabel": "@sanjiv",
+    "persona": "Sanjiv",
+    "palette": "claude",
+    "width": 3840,
+    "height": 2160,
+    "fps": 24,
+    "keep_review_labels": false,
+    "footer_wordmark": false,
+    "approval_status": "approved",
+    "template_reference": "books/confusion-matrix/youtube/claude-liam-confusion-matrix",
+    "approval_note": "User approved plan in this chat",
+    "build": {
+      "at": "2026-10-24T00:08:38",
+      "cut": "master",
+      "filled": 16,
+      "of": 16,
+      "slates": [],
+      "skin_warnings": []
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "B00",
+      "title": "The Search",
+      "visual": "Ciao, Sanjiv composer. Prompt: Explain semantic search with a tiny vector collection. Retain @sanjiv chip and agenda Embed / Store / Search.",
+      "narration_text": "Ciao. This is Sanjiv. Today we shall discuss embeddings, vector databases, and semantic search. You ask how to recover your account. A useful document might say reset your password. How does search connect those different words? Let us follow the numbers, build a tiny searchable collection, and see where similarity can mislead us.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "visual_intent": "Ciao, Sanjiv composer. Prompt: Explain semantic search with a tiny vector collection. Retain @sanjiv chip and agenda Embed / Store / Search.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Ciao, Sanjiv composer"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal each remaining element with narration; hold completed state before transition."
+          }
+        ],
+        "lane": "remotion",
+        "motion": "kinetic",
+        "remotion": {
+          "pattern": "ClaudeComposerAsk",
+          "props": {
+            "topic": "DATA SCIENCE · LANGUAGE MODELS",
+            "folderLabel": "@sanjiv",
+            "modelLabel": "Claude",
+            "effortLabel": "",
+            "largeText": true,
+            "greeting": "Ciao, Sanjiv",
+            "segment": "Embeddings to Semantic Search",
+            "command": "Explain semantic search with a tiny vector collection.",
+            "runningText": "following the vectors…",
+            "output": [
+              "EMBED → represent the text",
+              "STORE → keep vectors + metadata",
+              "SEARCH → rank useful candidates"
+            ],
+            "durationSeconds": 17.916
+          },
+          "rendered": {
+            "out": "media/B00.mp4",
+            "at": "2026-10-24T03:59:04.853217+00:00"
+          }
+        }
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B00.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 17.916,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B00.mp4",
+        "filled_by": "remotion:ClaudeComposerAsk",
+        "at": "2026-10-24T00:08:38"
+      },
+      "render_duration_s": 17.916666666666668
+    },
+    {
+      "beat_id": "B01",
+      "title": "The Big Picture",
+      "visual": "Old-template overview: type Search finds matching words. Revise matching words to related representations. Hold final statement. Seed 231023; lead silence 0.8 seconds.",
+      "narration_text": "Semantic search compares learned representations of text. An embedding model creates the vectors. A database stores and searches them. The resulting ranking gives us candidates to inspect, rather than a guarantee that the first result answers the question.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S1",
+        "S2"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "visual_intent": "Old-template overview: type Search finds matching words. Revise matching words to related representations. Hold final statement. Seed 231023; lead silence 0.8 seconds.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Old-template overview: type Search finds matching words"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal each remaining element with narration; hold completed state before transition."
+          }
+        ],
+        "lane": "remotion",
+        "motion": "kinetic",
+        "remotion": {
+          "pattern": "BrutalistHesitantWriter",
+          "props": {
+            "text": "Search finds words.",
+            "triggerWords": "words",
+            "replacementWords": "related representations",
+            "seed": "semantic-231023",
+            "fontSize": 72,
+            "mistakeRate": 0,
+            "hesitateWithin": 0,
+            "hesitateBetween": 0,
+            "charMs": 45,
+            "brandLabel": "",
+            "contextTitle": "From Text to Search",
+            "contextItems": [
+              {
+                "label": "Embed",
+                "detail": "learn a representation"
+              },
+              {
+                "label": "Store",
+                "detail": "preserve IDs and metadata"
+              },
+              {
+                "label": "Search",
+                "detail": "rank and evaluate"
+              }
+            ],
+            "durationSeconds": 15.921333
+          },
+          "rendered": {
+            "out": "media/B01.mp4",
+            "at": "2026-10-24T04:02:31.974767+00:00"
+          }
+        }
+      },
+      "lead_silence_s": 0.8,
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B01.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 15.921333,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B01.mp4",
+        "filled_by": "remotion:BrutalistHesitantWriter",
+        "at": "2026-10-24T00:08:38"
+      },
+      "render_duration_s": 15.958333333333334
+    },
+    {
+      "beat_id": "B02",
+      "title": "Three Different Jobs",
+      "visual": "Reveal text → embedding model → vector, then vector plus metadata → collection, then query → ranked documents. Three staged panels; no full pipeline plus prose wall.",
+      "narration_text": "Keep three jobs separate. An embedding is a list of numbers representing an input. A vector database manages those lists alongside identifiers and metadata. Semantic search uses a suitable representation and a similarity measure to retrieve related material. The database does not automatically give an arbitrary list of numbers a useful meaning.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Reveal text → embedding model → vector, then vector plus metadata → collection, then query → ranked documents. Three staged panels; no full pipeline plus prose wall.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Reveal text → embedding model → vector, then vector plus metadata → collection, then query → ranked documents"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal each remaining element with narration; hold completed state before transition."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B02_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B02.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 20.433333,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B02.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T00:08:38"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Three jobs revealed sequentially; lower meaning callout enters after midpoint. Completed frame reviewed."
+      },
+      "render_duration_s": 20.458333333333332
+    },
+    {
+      "beat_id": "B03",
+      "title": "A Learned Representation",
+      "visual": "Sentence card passes through encoder; output vector appears. Show schematic high-dimensional dots collapsing into clearly labeled conceptual 2D view. No named semantic axes.",
+      "narration_text": "An embedding model learns patterns from training examples. Its coordinates work together to represent text; individual dimensions usually do not have neat labels such as password or account. A two dimensional picture helps us imagine nearby items, but real embeddings can have many more dimensions. The picture is a teaching diagram, not a faithful map of every relationship.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S2"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Sentence card passes through encoder; output vector appears. Show schematic high-dimensional dots collapsing into clearly labeled conceptual 2D view. No named semantic axes.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Sentence card passes through encoder; output vector appears"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal each remaining element with narration; hold completed state before transition."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B03_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B03.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 20.646667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B03.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T00:08:38"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Encoder diagram transitions to conceptual dots after midpoint; keep readable whitespace around the geometric illustration."
+      },
+      "render_duration_s": 20.666666666666668
+    },
+    {
+      "beat_id": "B04",
+      "title": "Build the Collection",
+      "visual": "Split one short fictional help page into two self-contained passages. Transform a passage to a record with ID, text, vector, product and version. Highlight fields sequentially.",
+      "narration_text": "For a help center, we might store passages rather than whole manuals. Each record keeps a passage identifier, its text or a pointer to it, its embedding, and metadata such as product and version. Splitting should preserve enough context to answer a question. An isolated sentence can lose the condition that makes an instruction correct.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S1",
+        "S3"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Split one short fictional help page into two self-contained passages. Transform a passage to a record with ID, text, vector, product and version. Highlight fields sequentially.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Split one short fictional help page into two self-contained passages"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal each remaining element with narration; hold completed state before transition."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B04_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B04.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 18.748,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B04.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T00:08:38"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Record shown first; condition-preservation callout enters later with narration. Final state reviewed."
+      },
+      "render_duration_s": 18.75
+    },
+    {
+      "beat_id": "B05",
+      "title": "Encode the Query",
+      "visual": "Question How do I recover my account? enters compatible query encoder; document vectors stay fixed. Two paths meet at comparison. Label conceptual, no empirical score.",
+      "narration_text": "At search time, encode the question into a space compatible with the stored documents. Follow the model’s intended query and document setup; some models use different prompts or encoding paths. Equal vector length alone does not establish compatibility. Changing the embedding model generally means rebuilding the stored embeddings before comparing them with new query vectors.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Question How do I recover my account? enters compatible query encoder; document vectors stay fixed. Two paths meet at comparison. Label conceptual, no empirical score.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Question How do I recover my account? enters compatible query encoder; document vectors stay fixed"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal each remaining element with narration; hold completed state before transition."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B05_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B05.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 20.284,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B05.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T00:08:38"
+      },
+      "render_duration_s": 20.291666666666668
+    },
+    {
+      "beat_id": "B06",
+      "title": "Measure the Angle",
+      "visual": "Structured cosine fraction q dot d over norms; highlight numerator then denominator. Two nonzero arrows rotate to show angle. Label cosine score, not probability.",
+      "narration_text": "One common comparison is cosine similarity. It divides the dot product by the product of the two vector lengths, measuring alignment rather than raw magnitude. For unit length vectors, the dot product already equals cosine similarity. A high score means strong alignment under this representation. It is not a probability that the document is correct.",
+      "classification": "SHOW",
+      "source_refs": [
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Structured cosine fraction q dot d over norms; highlight numerator then denominator. Two nonzero arrows rotate to show angle. Label cosine score, not probability.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Structured cosine fraction q dot d over norms; highlight numerator then denominator"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal each remaining element with narration; hold completed state before transition."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B06_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B06.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 20.262667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B06.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T00:08:38"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Formula and angle are complete and readable at midpoint; probability caution arrives later.54 percent midpoint coverage is intentional."
+      },
+      "render_duration_s": 20.291666666666668
+    },
+    {
+      "beat_id": "B07",
+      "title": "A Tiny Executable Example",
+      "visual": "Persistent Constructed vectors — not model outputs label. Show q=(1,0), A=(0.8,0.6), B=(0.6,0.8), C=(0,1). Reveal exact computed scores one at a time; no semantic-axis labels.",
+      "narration_text": "Let us use deliberately constructed vectors so the arithmetic stays visible. Our query is one, zero. Document A is zero point eight, zero point six. Document B reverses those coordinates. Document C points straight up. All four vectors have unit length. Our executed Python example therefore gives cosine scores of zero point eight, zero point six, and zero.",
+      "classification": "SHOW",
+      "source_refs": [
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Persistent Constructed vectors — not model outputs label. Show q=(1,0), A=(0.8,0.6), B=(0.6,0.8), C=(0,1). Reveal exact computed scores one at a time; no semantic-axis labels.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Persistent Constructed vectors — not model outputs label"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal each remaining element with narration; hold completed state before transition."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B07_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B07.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 21.030667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B07.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T00:08:38"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Vectors A/B/C and scores reveal with spoken cues; empty score area at midpoint is intentional."
+      },
+      "render_duration_s": 21.041666666666668
+    },
+    {
+      "beat_id": "B08",
+      "title": "Rank, Then Apply the Requirement",
+      "visual": "A 0.8 old-version; B 0.6 current-version; C 0 current-version. First reveal all ranking, then eligibility version=current and filtered B,C. Do not imply physical filter execution order.",
+      "narration_text": "Without a filter, A ranks first. Now suppose A belongs to the old product version, while B and C belong to the current version. Requiring the current version removes A from the eligible set, so B becomes the highest scoring eligible result. This demonstrates a ranking rule, not a claim that these invented vectors understand the document text.",
+      "classification": "SHOW",
+      "source_refs": [
+        "E1",
+        "S4"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "A 0.8 old-version; B 0.6 current-version; C 0 current-version. First reveal all ranking, then eligibility version=current and filtered B,C. Do not imply physical filter execution order.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "A 0"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal each remaining element with narration; hold completed state before transition."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B08_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B08.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 19.217333,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B08.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T00:08:38"
+      },
+      "render_duration_s": 19.25
+    },
+    {
+      "beat_id": "B09",
+      "title": "Search at Scale",
+      "visual": "Left: exact scan visits every dot. Clear, then graph sketch visits subset; hold Approximate search may miss an exact neighbor. No fabricated latency figures.",
+      "narration_text": "Our tiny collection can score every eligible vector. At larger scale, an approximate nearest neighbor index can search a smaller part of the collection. HNSW is one common approach, organizing vectors in a navigable graph. Approximation trades some retrieval accuracy for efficiency. Compare its results with an exact baseline when deciding whether the tradeoff fits your application.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S3"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Left: exact scan visits every dot. Clear, then graph sketch visits subset; hold Approximate search may miss an exact neighbor. No fabricated latency figures.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Left: exact scan visits every dot"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal each remaining element with narration; hold completed state before transition."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B09_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B09.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 22.118667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B09.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T00:08:38"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Sparse graph diagram is the teaching content; more nodes or text would add clutter. Exact and approximate stages and final note visually reviewed."
+      },
+      "render_duration_s": 22.125
+    },
+    {
+      "beat_id": "B10",
+      "title": "Related Can Still Be Wrong",
+      "visual": "Two hypothetical passages: Resetting your password unlocks access / Resetting your password does not unlock access. Highlight does not. Show similar topic → read condition. No invented model scores.",
+      "narration_text": "Here is the failure case. Two passages can discuss the same action while making opposite claims: resetting your password unlocks access, and resetting your password does not unlock access. Topic similarity alone cannot settle that difference. A stale policy can also sound highly relevant. Inspect the retrieved text and its conditions; do not treat the nearest neighbor as verified evidence.",
+      "classification": "SHOW",
+      "source_refs": [
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Two hypothetical passages: Resetting your password unlocks access / Resetting your password does not unlock access. Highlight does not. Show similar topic → read condition. No invented model scores.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Two hypothetical passages: Resetting your password unlocks access / Resetting your password does not unlock access"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal each remaining element with narration; hold completed state before transition."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B10_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B10.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 21.329333,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B10.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T00:08:38"
+      },
+      "render_duration_s": 21.333333333333332
+    },
+    {
+      "beat_id": "B11",
+      "title": "Improve the Candidate List",
+      "visual": "Keyword and dense search feed one candidate tray; reranker examines query and passage pairs; human-labeled evaluation set checks outcomes. Stage each operation separately.",
+      "narration_text": "Exact identifiers, such as an error code, also matter. A hybrid system can combine lexical and vector retrieval. A reranker can then examine the query together with each candidate more closely. Evaluate the final ordering on representative questions with judged relevant documents. More candidates, a different embedding, and a reranker are design choices to test, not automatic improvements.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S5"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Keyword and dense search feed one candidate tray; reranker examines query and passage pairs; human-labeled evaluation set checks outcomes. Stage each operation separately.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Keyword and dense search feed one candidate tray; reranker examines query and passage pairs; human-labeled evaluation set checks outcomes"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal each remaining element with narration; hold completed state before transition."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B11_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B11.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 21.649958,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B11.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T00:08:38"
+      },
+      "render_duration_s": 21.666666666666668
+    },
+    {
+      "beat_id": "B12",
+      "title": "Where RAG Fits",
+      "visual": "Retrieved passage cards branch: search results to user, or context to language model then answer. Clear branch before next. Search independent of generation.",
+      "narration_text": "Semantic search can stop at a useful list of documents. In a RAG system, selected passages become context for a language model that writes an answer. The retrieval stage and the generation stage remain separate. Better search can provide better evidence, but the generated answer still needs to use that evidence accurately.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S1",
+        "S5"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Retrieved passage cards branch: search results to user, or context to language model then answer. Clear branch before next. Search independent of generation.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Retrieved passage cards branch: search results to user, or context to language model then answer"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal each remaining element with narration; hold completed state before transition."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B12_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B12.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 18.961958,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B12.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T00:08:38"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Short pipeline is shown before separate-stage explanation and evidence note; completed composition reviewed."
+      },
+      "render_duration_s": 19.0
+    },
+    {
+      "beat_id": "B13",
+      "title": "The Verdict",
+      "visual": "Old artifact page; three successive verdict lines: Embeddings represent / Databases retrieve / Evaluation decides usefulness.",
+      "narration_text": "Embeddings provide a representation. Vector databases make that representation searchable. Semantic search succeeds when the retrieved material serves the actual question, including its product, version, and conditions. Start with a small exact baseline, inspect failures, and add indexing or reranking when the measured benefit earns the extra complexity.",
+      "classification": "SHOW",
+      "source_refs": [
+        "E1",
+        "S3",
+        "S5"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "visual_intent": "Old artifact page; three successive verdict lines: Embeddings represent / Databases retrieve / Evaluation decides usefulness.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Old artifact page; three successive verdict lines: Embeddings represent / Databases retrieve / Evaluation decides usefulness"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal each remaining element with narration; hold completed state before transition."
+          }
+        ],
+        "lane": "remotion",
+        "motion": "kinetic",
+        "remotion": {
+          "pattern": "ClaudeVerdictArtifact",
+          "props": {
+            "artifactTitle": "Semantic Search · The Verdict",
+            "artifactHeading": "Represent. Retrieve. Evaluate.",
+            "brandLabel": "",
+            "artifactLines": [
+              "Embeddings represent",
+              "Databases retrieve",
+              "Evaluation decides usefulness"
+            ],
+            "durationSeconds": 20.454667
+          },
+          "rendered": {
+            "out": "media/B13.mp4",
+            "at": "2026-10-24T04:00:31.547675+00:00"
+          }
+        }
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B13.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 20.454667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B13.mp4",
+        "filled_by": "remotion:ClaudeVerdictArtifact",
+        "at": "2026-10-24T00:08:38"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "User-requested older verdict artifact preserves established whitespace and readable three-line summary."
+      },
+      "render_duration_s": 20.458333333333332
+    },
+    {
+      "beat_id": "B14",
+      "title": "Your Turn",
+      "visual": "Your turn composer with exact spoken prompt; after typing hold rubric: correct cosine / correct filter / honest interpretation. Keep @sanjiv chip.",
+      "narration_text": "Your turn. Try this prompt: Build a tiny cosine search with query one, zero and documents A, zero point eight, zero point six; B, zero point six, zero point eight; and C, zero, one. Mark A old and B and C current. Rank all documents, then rank only current documents. Explain why the scores do not prove semantic relevance. Check the arithmetic, the filter, and the explanation.",
+      "classification": "SHOW",
+      "source_refs": [
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "visual_intent": "Your turn composer with exact spoken prompt; after typing hold rubric: correct cosine / correct filter / honest interpretation. Keep @sanjiv chip.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Your turn composer with exact spoken prompt; after typing hold rubric: correct cosine / correct filter / honest interpretation"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal each remaining element with narration; hold completed state before transition."
+          }
+        ],
+        "lane": "remotion",
+        "motion": "kinetic",
+        "remotion": {
+          "pattern": "ClaudeComposerAsk",
+          "props": {
+            "topic": "DATA SCIENCE · LANGUAGE MODELS",
+            "folderLabel": "@sanjiv",
+            "modelLabel": "Claude",
+            "effortLabel": "",
+            "largeText": true,
+            "greeting": "Your turn.",
+            "segment": "Embeddings to Semantic Search",
+            "command": "Build a tiny cosine search with query one, zero and documents A, zero point eight, zero point six; B, zero point six, zero point eight; and C, zero, one. Mark A old and B and C current. Rank all documents, then rank only current documents. Explain why the scores do not prove semantic relevance.",
+            "runningText": "paste this into Claude…",
+            "output": [
+              "CHECK → cosine arithmetic",
+              "FILTER → current version",
+              "EXPLAIN → relevance is unproven"
+            ],
+            "durationSeconds": 20.348
+          },
+          "rendered": {
+            "out": "media/B14.mp4",
+            "at": "2026-10-24T04:01:18.338661+00:00"
+          }
+        }
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B14.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 20.348,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B14.mp4",
+        "filled_by": "remotion:ClaudeComposerAsk",
+        "at": "2026-10-24T00:08:38"
+      },
+      "render_duration_s": 20.375
+    },
+    {
+      "beat_id": "B15",
+      "title": "Embeddings to Search",
+      "visual": "Old-template centered closing title, split into readable title and subtitle: Embeddings to Search / Vector Databases & Semantic Search. Centered @sanjiv retained. No bottom-right wordmark.",
+      "narration_text": "This is Sanjiv. Represent the text, retrieve useful candidates, and check whether they answer the question. That is the connection between embeddings, vector databases, and semantic search.",
+      "classification": "SHOW",
+      "source_refs": [
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "visual_intent": "Old-template centered closing title, split into readable title and subtitle: Embeddings to Search / Vector Databases & Semantic Search. Centered @sanjiv retained. No bottom-right wordmark.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Old-template centered closing title, split into readable title and subtitle: Embeddings to Search / Vector Databases & Semantic Search"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal each remaining element with narration; hold completed state before transition."
+          }
+        ],
+        "lane": "remotion",
+        "motion": "kinetic",
+        "remotion": {
+          "pattern": "ClaudeTitleOutro",
+          "props": {
+            "title": "Embeddings + Vector Databases + Semantic Search",
+            "slug": "sanjiv-embeddings-vector-databases-semantic-search",
+            "handle": "@sanjiv",
+            "mascotGap": 100,
+            "durationSeconds": 12.252
+          },
+          "rendered": {
+            "out": "media/B15.mp4",
+            "at": "2026-10-24T04:01:44.946945+00:00"
+          }
+        }
+      },
+      "tail_silence_s": 1.5,
+      "audio_file": "mp3/beat-B15.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 12.252,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B15.mp4",
+        "filled_by": "remotion:ClaudeTitleOutro",
+        "at": "2026-10-24T00:08:38"
+      },
+      "render_duration_s": 12.291666666666666
+    }
+  ]
+}

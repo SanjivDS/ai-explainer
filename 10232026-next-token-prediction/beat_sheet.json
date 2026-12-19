@@ -1,0 +1,771 @@
+{
+  "metadata": {
+    "title": "How LLMs Generate Text - Next-Token Prediction",
+    "slug": "next-token-prediction",
+    "brand": "sanjiv",
+    "channel": "sanjiv",
+    "engine": "kokoro",
+    "voice_kokoro": "am_onyx",
+    "folderLabel": "@sanjiv",
+    "persona": "Sanjiv",
+    "palette": "claude",
+    "width": 3840,
+    "height": 2160,
+    "fps": 24,
+    "keep_review_labels": false,
+    "footer_wordmark": false,
+    "approval_status": "approved",
+    "template_reference": "books/confusion-matrix/youtube/claude-liam-confusion-matrix",
+    "approval_note": "User approved on 2026-10-22",
+    "build": {
+      "at": "2026-10-22T14:17:06",
+      "cut": "master",
+      "filled": 17,
+      "of": 17,
+      "slates": [],
+      "skin_warnings": []
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "B00",
+      "title": "The Question",
+      "narration_text": "Hola. This is Sanjiv. Today we shall discuss how large language models generate text through next-token prediction. You see a sentence appear. Underneath, the model repeatedly scores possible continuations. Let us follow one prediction, change the selection rule, and watch a sequence grow.",
+      "tail_silence_s": 0.7,
+      "classification": "CARD",
+      "estimated_duration_s": 14.0,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "lane": "remotion",
+        "motion": "kinetic",
+        "show": [
+          {
+            "at": "entry",
+            "event": "ClaudeComposerAsk: Hola, Sanjiv"
+          },
+          {
+            "at": "narrated mechanism",
+            "event": "Retain @sanjiv chip and agenda: Predict / Choose / Repeat. Actual ask: Animate a tiny next-token generator with supplied scores; compare greedy selection, sampling, temperature and top-p."
+          }
+        ],
+        "visual_intent": "ClaudeComposerAsk: Hola, Sanjiv. Retain @sanjiv chip and agenda: Predict / Choose / Repeat. Actual ask: Animate a tiny next-token generator with supplied scores; compare greedy selection, sampling, temperature and top-p.",
+        "remotion": {
+          "pattern": "ClaudeComposerAsk",
+          "props": {
+            "topic": "DATA SCIENCE · NEURAL NETWORKS",
+            "folderLabel": "@sanjiv",
+            "modelLabel": "Claude",
+            "effortLabel": "",
+            "largeText": true,
+            "greeting": "Hola, Sanjiv",
+            "segment": "Next-Token Prediction",
+            "command": "Animate a tiny next-token generator with supplied scores. Compare greedy selection, sampling, temperature and top-p.",
+            "runningText": "following the generation loop…",
+            "output": [
+              "PREDICT → vocabulary scores",
+              "CHOOSE → decoding rule",
+              "REPEAT → extend the context"
+            ],
+            "durationSeconds": 16.678667
+          },
+          "rendered": {
+            "out": "media/B00.mp4",
+            "at": "2026-10-22T12:39:43.585596+00:00"
+          }
+        }
+      },
+      "audio_file": "mp3/beat-B00.mp3",
+      "actual_duration_s": 16.678667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B00.mp4",
+        "filled_by": "remotion:ClaudeComposerAsk",
+        "at": "2026-10-22T14:17:06"
+      },
+      "render_duration_s": 16.708333333333332
+    },
+    {
+      "beat_id": "B01",
+      "title": "The Big Picture",
+      "narration_text": "Text arrives in repeated steps. Each new token depends on the context available so far. The model produces scores; a decoding rule turns those scores into a choice. That choice joins the context, and the process repeats. The distinction between prediction and selection explains why outputs can vary.",
+      "tail_silence_s": 0.7,
+      "classification": "CARD",
+      "estimated_duration_s": 17.6,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "lane": "remotion",
+        "motion": "kinetic",
+        "show": [
+          {
+            "at": "entry",
+            "event": "BrutalistHesitantWriter, old-template correction: Text arrives in one step"
+          },
+          {
+            "at": "narrated mechanism",
+            "event": "Replace one with repeated. Final: Text arrives in repeated steps. Then show Predict / Choose / Append."
+          }
+        ],
+        "visual_intent": "BrutalistHesitantWriter, old-template correction: Text arrives in one step. Replace one with repeated. Final: Text arrives in repeated steps. Then show Predict / Choose / Append.",
+        "remotion": {
+          "pattern": "BrutalistHesitantWriter",
+          "props": {
+            "text": "Text arrives instantly.",
+            "triggerWords": "instantly",
+            "replacementWords": "in repeated steps",
+            "seed": "next-token-20261022",
+            "fontSize": 82,
+            "mistakeRate": 0,
+            "hesitateWithin": 0,
+            "hesitateBetween": 0,
+            "charMs": 45,
+            "brandLabel": "",
+            "contextTitle": "The Generation Loop",
+            "contextItems": [
+              {
+                "label": "Predict",
+                "detail": "score the vocabulary"
+              },
+              {
+                "label": "Choose",
+                "detail": "select a next token"
+              },
+              {
+                "label": "Append",
+                "detail": "extend the context"
+              }
+            ],
+            "durationSeconds": 18.502667
+          },
+          "rendered": {
+            "out": "media/B01.mp4",
+            "at": "2026-10-22T12:43:52.568301+00:00"
+          }
+        }
+      },
+      "lead_silence_s": 0.8,
+      "audio_file": "mp3/beat-B01.mp3",
+      "actual_duration_s": 18.502667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B01.mp4",
+        "filled_by": "remotion:BrutalistHesitantWriter",
+        "at": "2026-10-22T14:17:06"
+      },
+      "render_duration_s": 18.541666666666668
+    },
+    {
+      "beat_id": "B02",
+      "title": "The Generation Loop",
+      "narration_text": "Keep this loop in view. First, encode the prompt as token IDs. Next, run the model on the available context. Use its output to choose a next token. Append that token, then continue. We are following ordinary autoregressive generation; implementation shortcuts can accelerate this process without changing the basic prediction task.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 18.0,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B02_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "B02_Scene: draw context → model → scores → selection → appended token; return path outside node labels"
+          },
+          {
+            "at": "narrated mechanism",
+            "event": "Highlight each operation in narration order."
+          }
+        ],
+        "visual_intent": "B02_Scene: draw context → model → scores → selection → appended token; return path outside node labels. Highlight each operation in narration order."
+      },
+      "audio_file": "mp3/beat-B02.mp3",
+      "actual_duration_s": 19.004,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B02.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-22T14:17:06"
+      },
+      "render_duration_s": 19.041666666666668
+    },
+    {
+      "beat_id": "B03",
+      "title": "Tokens Into Scores",
+      "narration_text": "A token can represent a word, part of a word, or punctuation. In a decoder-only Transformer, embeddings and causal attention build contextual representations. The final input position supplies a vector that the output layer maps to vocabulary scores, called logits. A larger logit means a stronger relative preference, before normalization.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 18.8,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B03_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "B03_Scene: schematic token chips feed embeddings and causal Transformer blocks; last-position vector expands to vocabulary-score rows"
+          },
+          {
+            "at": "narrated mechanism",
+            "event": "Separate position and vocabulary axes."
+          }
+        ],
+        "visual_intent": "B03_Scene: schematic token chips feed embeddings and causal Transformer blocks; last-position vector expands to vocabulary-score rows. Separate position and vocabulary axes."
+      },
+      "audio_file": "mp3/beat-B03.mp3",
+      "actual_duration_s": 20.54,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B03.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-22T14:17:06"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Progressive architecture reveals reserve the lower output-layer region until the narrated output-layer cue. Final frame uses that region. Reviewed15/50/85 frames: legible components, balanced final layout, no collisions."
+      },
+      "render_duration_s": 20.541666666666668
+    },
+    {
+      "beat_id": "B04",
+      "title": "A Tiny Vocabulary",
+      "narration_text": "Our toy vocabulary has just three possible next tokens: tea, coffee, and juice, each including a leading space. We supply their scores as two, one, and zero. These are constructed numbers, not measurements from a language model. Keeping the vocabulary tiny lets us inspect every step of the decoding calculation.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 19.2,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B04_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "B04_Scene: label Constructed toy vocabulary"
+          },
+          {
+            "at": "narrated mechanism",
+            "event": "Prompt I would like → three output tokens with visible leading-space markers: tea, coffee, juice. Scores grow to 2, 1, 0. Vocabulary is exactly three candidates, not a truncated real-model chart."
+          }
+        ],
+        "visual_intent": "B04_Scene: label Constructed toy vocabulary. Prompt I would like → three output tokens with visible leading-space markers: tea, coffee, juice. Scores grow to 2, 1, 0. Vocabulary is exactly three candidates, not a truncated real-model chart."
+      },
+      "audio_file": "mp3/beat-B04.mp3",
+      "actual_duration_s": 18.172,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B04.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-22T14:17:06"
+      },
+      "render_duration_s": 18.208333333333332
+    },
+    {
+      "beat_id": "B05",
+      "title": "Scores Become Probabilities",
+      "narration_text": "Softmax turns those relative scores into positive probabilities that add up to one. Exponentiate each score, then divide by the sum of all three exponentials. Tea receives about sixty-six point five percent, coffee twenty-four point five, and juice nine. The distribution describes our supplied scores; it does not certify a correct answer.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 23.2,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B05_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "B05_Scene: staged structured softmax formula and glossary: z score, i candidate index, j summed index, p probability"
+          },
+          {
+            "at": "narrated mechanism",
+            "event": "Exponentials → normalized bars from zero: 66.5%,24.5%,9.0%. No simultaneous long table."
+          }
+        ],
+        "visual_intent": "B05_Scene: staged structured softmax formula and glossary: z score, i candidate index, j summed index, p probability. Exponentials → normalized bars from zero: 66.5%,24.5%,9.0%. No simultaneous long table."
+      },
+      "audio_file": "mp3/beat-B05.mp3",
+      "actual_duration_s": 19.985333,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B05.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-22T14:17:06"
+      },
+      "render_duration_s": 20.0
+    },
+    {
+      "beat_id": "B06",
+      "title": "Greedy or Sampled",
+      "narration_text": "Greedy decoding chooses the largest probability, so it picks tea. Sampling instead draws according to the distribution. On this probability strip, a draw of zero point eight falls in the coffee interval. Coffee can therefore be selected even though tea ranks first. The distribution stays the same; the selection rule changes.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 21.2,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B06_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "B06_Scene: same distribution in two lanes"
+          },
+          {
+            "at": "narrated mechanism",
+            "event": "Greedy selects tea. Sampling uses cumulative intervals [0,.665), [.665,.910), [.910,1); recorded draw .800 selects coffee. Hold side-by-side result ≥2 seconds."
+          }
+        ],
+        "visual_intent": "B06_Scene: same distribution in two lanes. Greedy selects tea. Sampling uses cumulative intervals [0,.665), [.665,.910), [.910,1); recorded draw .800 selects coffee. Hold side-by-side result ≥2 seconds."
+      },
+      "audio_file": "mp3/beat-B06.mp3",
+      "actual_duration_s": 18.406667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B06.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-22T14:17:06"
+      },
+      "render_duration_s": 18.416666666666668
+    },
+    {
+      "beat_id": "B07",
+      "title": "Append and Predict Again",
+      "narration_text": "Now coffee becomes part of the input: I would like coffee. The next prediction is conditioned on this extended context. We must obtain a fresh distribution; reusing the old drink probabilities would be wrong. Ordinary inference changes the context while keeping the learned model weights fixed. Generating a token is not itself a training update.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 20.4,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B07_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "B07_Scene: coffee chip moves into prompt I would like coffee"
+          },
+          {
+            "at": "narrated mechanism",
+            "event": "Clear old score bars before a fresh, unnumbered next-score schematic. Loop arrow closes; no fabricated second-step model result."
+          }
+        ],
+        "visual_intent": "B07_Scene: coffee chip moves into prompt I would like coffee. Clear old score bars before a fresh, unnumbered next-score schematic. Loop arrow closes; no fabricated second-step model result."
+      },
+      "audio_file": "mp3/beat-B07.mp3",
+      "actual_duration_s": 18.94,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B07.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-22T14:17:06"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Two-stage append animation keeps the sentence above the new-context/model/scores chain. The concluding fixed-weights note enters below on its spoken cue. Midpoint whitespace separates these stages; reviewed final layout is intentional."
+      },
+      "render_duration_s": 18.958333333333332
+    },
+    {
+      "beat_id": "B08",
+      "title": "Temperature Changes the Distribution",
+      "narration_text": "Temperature rescales logits before softmax. With our fixed scores, lowering temperature to one half concentrates probability on tea. Raising it to two makes the distribution flatter. Positive temperature preserves the ranking of these logits; it changes how strongly sampling favors the leader. Greedy selection is a separate rule, rather than division by zero.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 18.4,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B08_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "B08_Scene: same scores; T=.5,1,2; bars morph with consistent axis"
+          },
+          {
+            "at": "narrated mechanism",
+            "event": "Tea probabilities 86.7%,66.5%,50.6%. Structured p_i(T) formula; T>0; greedy shown as separate control."
+          }
+        ],
+        "visual_intent": "B08_Scene: same scores; T=.5,1,2; bars morph with consistent axis. Tea probabilities 86.7%,66.5%,50.6%. Structured p_i(T) formula; T>0; greedy shown as separate control."
+      },
+      "audio_file": "mp3/beat-B08.mp3",
+      "actual_duration_s": 20.433333,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B08.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-22T14:17:06"
+      },
+      "render_duration_s": 20.458333333333332
+    },
+    {
+      "beat_id": "B09",
+      "title": "Top-p Keeps a Probability Budget",
+      "narration_text": "Top-p sampling keeps a high-probability set of candidates. At a threshold of zero point eight, tea alone falls short. Adding coffee takes the cumulative probability above the threshold, so both remain. Juice is excluded. Renormalizing the retained probabilities gives about seventy-three percent for tea and twenty-seven for coffee. Then we sample within that smaller set.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 19.6,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B09_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "B09_Scene: baseline T=1; sorted cumulative masses .665,.910,1.0"
+          },
+          {
+            "at": "narrated mechanism",
+            "event": "Threshold .8 includes first two; remove juice; renormalize to73.1%,26.9%. Keep crossing token visible."
+          }
+        ],
+        "visual_intent": "B09_Scene: baseline T=1; sorted cumulative masses .665,.910,1.0. Threshold .8 includes first two; remove juice; renormalize to73.1%,26.9%. Keep crossing token visible."
+      },
+      "audio_file": "mp3/beat-B09.mp3",
+      "actual_duration_s": 20.646667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B09.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-22T14:17:06"
+      },
+      "render_duration_s": 20.666666666666668
+    },
+    {
+      "beat_id": "B10",
+      "title": "Where the Scores Come From",
+      "narration_text": "During next-token training, each position is paired with the token that actually followed it in the training text. Cross-entropy penalizes assigning that target too little probability. Backpropagation updates the model parameters. A causal mask prevents later positions from leaking the answer. Training learns the scoring function; generation applies it to a growing context.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 20.0,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B10_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "B10_Scene: shifted input [START,I,drink] / target [I,drink,tea]; future targets shielded"
+          },
+          {
+            "at": "narrated mechanism",
+            "event": "One observed target highlighted; loss sends gradient arrow to model parameters. Separate Training and Generation labels."
+          }
+        ],
+        "visual_intent": "B10_Scene: shifted input [START,I,drink] / target [I,drink,tea]; future targets shielded. One observed target highlighted; loss sends gradient arrow to model parameters. Separate Training and Generation labels."
+      },
+      "audio_file": "mp3/beat-B10.mp3",
+      "actual_duration_s": 20.497958,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B10.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-22T14:17:06"
+      },
+      "render_duration_s": 20.5
+    },
+    {
+      "beat_id": "B11",
+      "title": "A Greedy Choice Can Lose",
+      "narration_text": "Try a counterexample. The first choice favors A with probability zero point six over B with zero point four. Greedy takes A, then X, producing a path probability of zero point three zero six. But B followed by X has probability zero point three nine six. Choosing the best immediate token can miss the most probable complete sequence.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 19.2,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B11_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "B11_Scene: constructed two-step tree, root A .6 / B .4; A→X .51,Y .49; B→X .99,Y .01; all paths end EOS probability1"
+          },
+          {
+            "at": "narrated mechanism",
+            "event": "Highlight greedy AX .306 versus BX .396; use computed results."
+          }
+        ],
+        "visual_intent": "B11_Scene: constructed two-step tree, root A .6 / B .4; A→X .51,Y .49; B→X .99,Y .01; all paths end EOS probability1. Highlight greedy AX .306 versus BX .396; use computed results."
+      },
+      "audio_file": "mp3/beat-B11.mp3",
+      "actual_duration_s": 19.708,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B11.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-22T14:17:06"
+      },
+      "render_duration_s": 19.708333333333332
+    },
+    {
+      "beat_id": "B12",
+      "title": "How Generation Stops",
+      "narration_text": "The loop needs an exit. Generation may end when an end-of-sequence token is selected, a configured stop condition is met, or a token limit is reached. The tokenizer decodes the generated IDs into readable text. Reaching a length limit can cut an answer short; a stopped stream does not necessarily mean the thought is complete.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 18.8,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B12_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "B12_Scene: loop branches to EOS, configured stop condition, or token limit"
+          },
+          {
+            "at": "narrated mechanism",
+            "event": "Render token IDs into visible text; special EOS removed from displayed sentence. Stop-condition labels remain outside arrows."
+          }
+        ],
+        "visual_intent": "B12_Scene: loop branches to EOS, configured stop condition, or token limit. Render token IDs into visible text; special EOS removed from displayed sentence. Stop-condition labels remain outside arrows."
+      },
+      "audio_file": "mp3/beat-B12.mp3",
+      "actual_duration_s": 18.812,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B12.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-22T14:17:06"
+      },
+      "render_duration_s": 18.833333333333332
+    },
+    {
+      "beat_id": "B13",
+      "title": "Test the Decoder",
+      "narration_text": "Our runnable example checks the mechanism directly. The probabilities sum to one. Lower temperature increases the leading probability for these scores. Top-p removes juice and renormalizes what remains. Finally, enumerating every path confirms the greedy counterexample. These checks validate our toy decoder arithmetic, not the factual reliability or language quality of an actual model.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 21.6,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B13_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "B13_Scene: recorded evidence/results.json rendered as four sequential assertions: sum=1; T=.5 increases leader mass; top-p excludes juice; greedy AX differs from max BX"
+          },
+          {
+            "at": "narrated mechanism",
+            "event": "Python artifact pointer, no claim of trained-model test."
+          }
+        ],
+        "visual_intent": "B13_Scene: recorded evidence/results.json rendered as four sequential assertions: sum=1; T=.5 increases leader mass; top-p excludes juice; greedy AX differs from max BX. Python artifact pointer, no claim of trained-model test."
+      },
+      "audio_file": "mp3/beat-B13.mp3",
+      "actual_duration_s": 21.862667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B13.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-22T14:17:06"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Four executed checks reveal sequentially on narration cues. The fourth row and bottom evidence label are reserved at midpoint and fill at the final state. Reviewed15/50/85 frames; no undersized text or collision."
+      },
+      "render_duration_s": 21.875
+    },
+    {
+      "beat_id": "B14",
+      "title": "The Verdict",
+      "narration_text": "The model scores continuations. The decoder chooses among them. The chosen token becomes context for the next step. Temperature and candidate filtering alter the sampling distribution; they do not verify the content. Understanding this loop gives you a practical way to explain variation, diagnose repetition, and separate fluent output from checked information.",
+      "tail_silence_s": 0.7,
+      "classification": "CARD",
+      "estimated_duration_s": 20.8,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "lane": "remotion",
+        "motion": "kinetic",
+        "show": [
+          {
+            "at": "entry",
+            "event": "ClaudeVerdictArtifact in older template: Predict scores / Choose a token / Append and repeat / Check claims separately."
+          },
+          {
+            "at": "narrated mechanism",
+            "event": "ClaudeVerdictArtifact in older template: Predict scores / Choose a token / Append and repeat / Check claims separately."
+          }
+        ],
+        "visual_intent": "ClaudeVerdictArtifact in older template: Predict scores / Choose a token / Append and repeat / Check claims separately.",
+        "remotion": {
+          "pattern": "ClaudeVerdictArtifact",
+          "props": {
+            "artifactTitle": "Next-Token Prediction · The Verdict",
+            "artifactHeading": "Predict. Choose. Repeat.",
+            "brandLabel": "",
+            "artifactLines": [
+              "Predict vocabulary scores",
+              "Choose one token",
+              "Append and repeat",
+              "Check claims separately"
+            ],
+            "durationSeconds": 20.454667
+          },
+          "rendered": {
+            "out": "media/B14.mp4",
+            "at": "2026-10-22T12:41:21.537431+00:00"
+          }
+        }
+      },
+      "audio_file": "mp3/beat-B14.mp3",
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Older Claude verdict-artifact template requested by user; deliberate whitespace around four conclusions."
+      },
+      "actual_duration_s": 20.454667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B14.mp4",
+        "filled_by": "remotion:ClaudeVerdictArtifact",
+        "at": "2026-10-22T14:17:06"
+      },
+      "render_duration_s": 20.458333333333332
+    },
+    {
+      "beat_id": "B15",
+      "title": "Your Turn",
+      "narration_text": "Build a toy decoder with logits two, one, and zero. Compare greedy selection, temperature sampling, and top-p at zero point eight. Show the probabilities and test that they sum to one. Use this prompt with the companion example. Check the retained candidates and reproduce the greedy counterexample before trying a larger vocabulary.",
+      "tail_silence_s": 0.7,
+      "classification": "CARD",
+      "estimated_duration_s": 21.2,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "lane": "remotion",
+        "motion": "kinetic",
+        "show": [
+          {
+            "at": "entry",
+            "event": "ClaudeComposerAsk: exact first three narration sentences as command; @sanjiv chip and agenda; results include probability sum, candidate set, greedy counterexample."
+          },
+          {
+            "at": "narrated mechanism",
+            "event": "ClaudeComposerAsk: exact first three narration sentences as command; @sanjiv chip and agenda; results include probability sum, candidate set, greedy counterexample."
+          }
+        ],
+        "visual_intent": "ClaudeComposerAsk: exact first three narration sentences as command; @sanjiv chip and agenda; results include probability sum, candidate set, greedy counterexample.",
+        "remotion": {
+          "pattern": "ClaudeComposerAsk",
+          "props": {
+            "topic": "DATA SCIENCE · NEURAL NETWORKS",
+            "folderLabel": "@sanjiv",
+            "modelLabel": "Claude",
+            "effortLabel": "",
+            "largeText": true,
+            "greeting": "Your turn.",
+            "segment": "Next-Token Prediction",
+            "command": "Build a toy decoder with logits two, one, and zero. Compare greedy selection, temperature sampling, and top-p at zero point eight. Show the probabilities and test that they sum to one.",
+            "runningText": "paste this into Claude…",
+            "output": [
+              "PREDICT → vocabulary scores",
+              "CHOOSE → decoding rule",
+              "REPEAT → extend the context"
+            ],
+            "durationSeconds": 18.961958
+          },
+          "rendered": {
+            "out": "media/B15.mp4",
+            "at": "2026-10-22T12:42:08.909930+00:00"
+          }
+        }
+      },
+      "audio_file": "mp3/beat-B15.mp3",
+      "actual_duration_s": 18.961958,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B15.mp4",
+        "filled_by": "remotion:ClaudeComposerAsk",
+        "at": "2026-10-22T14:17:06"
+      },
+      "render_duration_s": 19.0
+    },
+    {
+      "beat_id": "B16",
+      "title": "How LLMs Generate Text",
+      "narration_text": "How LLMs Generate Text. Next-Token Prediction. This is Sanjiv.",
+      "tail_silence_s": 1.5,
+      "classification": "CARD",
+      "estimated_duration_s": 3.2,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "lane": "remotion",
+        "motion": "kinetic",
+        "show": [
+          {
+            "at": "entry",
+            "event": "ClaudeTitleOutro exact episode title wrapped safely; centered @sanjiv retained, no bottom-right footer; old mascot treatment."
+          },
+          {
+            "at": "narrated mechanism",
+            "event": "ClaudeTitleOutro exact episode title wrapped safely; centered @sanjiv retained, no bottom-right footer; old mascot treatment."
+          }
+        ],
+        "visual_intent": "ClaudeTitleOutro exact episode title wrapped safely; centered @sanjiv retained, no bottom-right footer; old mascot treatment.",
+        "remotion": {
+          "pattern": "ClaudeTitleOutro",
+          "props": {
+            "title": "How LLMs Generate Text - Next-Token Prediction",
+            "slug": "sanjiv-next-token-prediction",
+            "handle": "@sanjiv",
+            "mascotGap": 100,
+            "durationSeconds": 6.406667
+          },
+          "rendered": {
+            "out": "media/B16.mp4",
+            "at": "2026-10-22T12:42:26.855149+00:00"
+          }
+        }
+      },
+      "audio_file": "mp3/beat-B16.mp3",
+      "actual_duration_s": 6.406667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B16.mp4",
+        "filled_by": "remotion:ClaudeTitleOutro",
+        "at": "2026-10-22T14:17:06"
+      },
+      "render_duration_s": 6.416666666666667
+    }
+  ]
+}

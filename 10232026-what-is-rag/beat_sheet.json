@@ -1,0 +1,818 @@
+{
+  "metadata": {
+    "title": "What Is RAG and Why Do LLMs Need It?",
+    "slug": "what-is-rag",
+    "brand": "sanjiv",
+    "channel": "sanjiv",
+    "engine": "kokoro",
+    "voice_kokoro": "am_onyx",
+    "folderLabel": "@sanjiv",
+    "persona": "Sanjiv",
+    "palette": "claude",
+    "width": 3840,
+    "height": 2160,
+    "fps": 24,
+    "keep_review_labels": false,
+    "footer_wordmark": false,
+    "approval_status": "approved",
+    "template_reference": "books/confusion-matrix/youtube/claude-liam-confusion-matrix",
+    "approval_note": "User approved on 2026-10-23",
+    "build": {
+      "at": "2026-10-23T18:16:42",
+      "cut": "master",
+      "filled": 16,
+      "of": 16,
+      "slates": [],
+      "skin_warnings": []
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "B00",
+      "title": "The Question",
+      "visual": "Open on Hola, Sanjiv in the old composer. Type: Explain RAG using a small fictional product manual. Reveal @sanjiv chip and agenda: Retrieve / Ground / Verify.",
+      "narration_text": "Hola. This is Sanjiv. Today we shall discuss what RAG is and why language models use it. A model can write a confident answer without having the document that contains the answer. Let us follow one question from a small product manual into a model’s context, and see where this system can still go wrong.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "visual_intent": "Open on Hola, Sanjiv in the old composer. Type: Explain RAG using a small fictional product manual. Reveal @sanjiv chip and agenda: Retrieve / Ground / Verify.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Open on Hola, Sanjiv in the old composer"
+          },
+          {
+            "at": "spoken cue",
+            "event": "Type: Explain RAG using a small fictional product manual. Reveal @sanjiv chip and agenda: Retrieve / Ground / Verify."
+          }
+        ],
+        "lane": "remotion",
+        "motion": "kinetic",
+        "remotion": {
+          "pattern": "ClaudeComposerAsk",
+          "props": {
+            "topic": "DATA SCIENCE · LANGUAGE MODELS",
+            "folderLabel": "@sanjiv",
+            "modelLabel": "Claude",
+            "effortLabel": "",
+            "largeText": true,
+            "greeting": "Hola, Sanjiv",
+            "segment": "Retrieval Augmented Generation",
+            "command": "Explain RAG using a small fictional product manual.",
+            "runningText": "following the evidence…",
+            "output": [
+              "RETRIEVE → find relevant passages",
+              "GROUND → build the context",
+              "VERIFY → inspect support"
+            ],
+            "durationSeconds": 17.852
+          },
+          "rendered": {
+            "out": "media/B00.mp4",
+            "at": "2026-10-23T14:58:51.355321+00:00"
+          }
+        }
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B00.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 17.852,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B00.mp4",
+        "filled_by": "remotion:ClaudeComposerAsk",
+        "at": "2026-10-23T18:16:42"
+      },
+      "render_duration_s": 17.875
+    },
+    {
+      "beat_id": "B01",
+      "title": "The Big Picture",
+      "visual": "Type RAG supplies answers. Correct answers to evidence. Hold: RAG supplies evidence. Seed 231026; lead silence 0.8 seconds; correction must finish before cut.",
+      "narration_text": "RAG supplies evidence. The system retrieves relevant material and gives it to a language model while it answers. That can make answers more grounded, but finding a passage and using it correctly are separate problems.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "visual_intent": "Type RAG supplies answers. Correct answers to evidence. Hold: RAG supplies evidence. Seed 231026; lead silence 0.8 seconds; correction must finish before cut.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Type RAG supplies answers"
+          },
+          {
+            "at": "spoken cue",
+            "event": "Correct answers to evidence. Hold: RAG supplies evidence. Seed 231026; lead silence 0.8 seconds; correction must finish before cut."
+          }
+        ],
+        "lane": "remotion",
+        "motion": "kinetic",
+        "remotion": {
+          "pattern": "BrutalistHesitantWriter",
+          "props": {
+            "text": "RAG supplies answers.",
+            "triggerWords": "answers",
+            "replacementWords": "evidence",
+            "seed": "rag-231026",
+            "fontSize": 72,
+            "mistakeRate": 0,
+            "hesitateWithin": 0,
+            "hesitateBetween": 0,
+            "charMs": 45,
+            "brandLabel": "",
+            "contextTitle": "Follow the Evidence",
+            "contextItems": [
+              {
+                "label": "Retrieve",
+                "detail": "find useful passages"
+              },
+              {
+                "label": "Augment",
+                "detail": "supply the context"
+              },
+              {
+                "label": "Generate",
+                "detail": "answer with support"
+              }
+            ],
+            "durationSeconds": 14.129333
+          },
+          "rendered": {
+            "out": "media/B01.mp4",
+            "at": "2026-10-23T14:59:29.717165+00:00"
+          }
+        }
+      },
+      "lead_silence_s": 0.8,
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B01.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 14.129333,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B01.mp4",
+        "filled_by": "remotion:BrutalistHesitantWriter",
+        "at": "2026-10-23T18:16:42"
+      },
+      "render_duration_s": 14.166666666666666
+    },
+    {
+      "beat_id": "B02",
+      "title": "Retrieve, Augment, Generate",
+      "visual": "Draw three stages in sequence: Retrieve → Augment → Generate. Move a question through search, selected passages into a context container, then context into a model. Keep a miniature of this route for the worked example.",
+      "narration_text": "RAG stands for retrieval augmented generation. Retrieve means finding useful information. Augment means adding that information to the model’s input. Generate means producing an answer using that input. We will follow a common document-based design. The search system and the language model do different jobs, and either part can fail.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S1",
+        "S2"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Draw three stages in sequence: Retrieve → Augment → Generate. Move a question through search, selected passages into a context container, then context into a model. Keep a miniature of this route for the worked example.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Draw three stages in sequence: Retrieve → Augment → Generate"
+          },
+          {
+            "at": "spoken cue",
+            "event": "Move a question through search, selected passages into a context container, then context into a model. Keep a miniature of this route for the worked example."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B02_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B02.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 19.238667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B02.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T18:16:42"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Three-stage framework is revealed in spoken order; lower context example arrives after the midpoint. Deliberate staged disclosure; final composition inspected."
+      },
+      "render_duration_s": 19.25
+    },
+    {
+      "beat_id": "B03",
+      "title": "The Missing Manual",
+      "visual": "Reveal fictional Atlas lamp manual v2, section Battery: runtime eight hours; charging three hours. Put the question How long does the Atlas lamp take to charge? beside it. Model parameters remain separate; no fabricated baseline response.",
+      "narration_text": "Here is our fictional Atlas lamp manual. It says the lamp runs for eight hours and takes three hours to charge. Our question asks about charging. Those are different facts. A language model’s training is not a dependable lookup table for this particular manual. We need to supply the relevant information before judging its answer.",
+      "classification": "SHOW",
+      "source_refs": [
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Reveal fictional Atlas lamp manual v2, section Battery: runtime eight hours; charging three hours. Put the question How long does the Atlas lamp take to charge? beside it. Model parameters remain separate; no fabricated baseline response.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Reveal fictional Atlas lamp manual v2, section Battery: runtime eight hours; charging three hours"
+          },
+          {
+            "at": "spoken cue",
+            "event": "Put the question How long does the Atlas lamp take to charge? beside it. Model parameters remain separate; no fabricated baseline response."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B03_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B03.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 18.278667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B03.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T18:16:42"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Two large readable manual/question cards are compared before the mini-route appears on the supply cue. Whitespace preserves the side-by-side comparison."
+      },
+      "render_duration_s": 18.291666666666668
+    },
+    {
+      "beat_id": "B04",
+      "title": "Prepare the Collection",
+      "visual": "Split the constructed manual at section boundaries. Preserve title, version, section and chunk ID on cards. Move cards into a searchable index; no arbitrary token count claims.",
+      "narration_text": "First prepare the collection. Break long documents into useful passages, often called chunks, and retain their source information. Keep the charging sentence with enough surrounding context to identify the product. If a chunk says only three hours, it has lost what those hours describe. The index helps us find passages later; it is separate from the generator’s parameters.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S2"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Split the constructed manual at section boundaries. Preserve title, version, section and chunk ID on cards. Move cards into a searchable index; no arbitrary token count claims.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Split the constructed manual at section boundaries"
+          },
+          {
+            "at": "spoken cue",
+            "event": "Preserve title, version, section and chunk ID on cards. Move cards into a searchable index; no arbitrary token count claims."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B04_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B04.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 19.985333,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B04.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T18:16:42"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Document chunks are explained before the index container appears late on the index helps cue. Midpoint intentionally holds only source and chunk rows."
+      },
+      "render_duration_s": 20.0
+    },
+    {
+      "beat_id": "B05",
+      "title": "Two Ways to Search",
+      "visual": "Two search lanes: exact Atlas term highlights, then conceptual relation charge ↔ recharge. Label semantic view schematic; no invented vector coordinates. Merge candidate IDs with deduplication.",
+      "narration_text": "Keyword search can match product names and exact terms. Embedding search represents text numerically and can match related meanings even when wording differs. Some systems combine both. Neither similarity nor a keyword match proves that a passage answers the question. These are ways to find candidates, which still need selection and checking.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S2"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Two search lanes: exact Atlas term highlights, then conceptual relation charge ↔ recharge. Label semantic view schematic; no invented vector coordinates. Merge candidate IDs with deduplication.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Two search lanes: exact Atlas term highlights, then conceptual relation charge ↔ recharge"
+          },
+          {
+            "at": "spoken cue",
+            "event": "Label semantic view schematic; no invented vector coordinates. Merge candidate IDs with deduplication."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B05_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B05.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 19.068,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B05.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T18:16:42"
+      },
+      "render_duration_s": 19.083333333333332
+    },
+    {
+      "beat_id": "B06",
+      "title": "Run a Tiny Retriever",
+      "visual": "Render actual evidence/retrieve.py output in a native code/output view. Three chunk IDs move into ranked rows, ordered by computed distinct query-term overlap. Label toy lexical retriever, executed; not semantic search.",
+      "narration_text": "For a transparent example, our tiny Python retriever counts shared query terms and orders the passages. Watch the Atlas battery passage rise above a shipping passage and another lamp’s manual. This is an executed keyword toy, not a production search engine. Its value is that we can inspect exactly why it chose a passage.",
+      "classification": "SHOW",
+      "source_refs": [
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Render actual evidence/retrieve.py output in a native code/output view. Three chunk IDs move into ranked rows, ordered by computed distinct query-term overlap. Label toy lexical retriever, executed; not semantic search.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Render actual evidence/retrieve.py output in a native code/output view"
+          },
+          {
+            "at": "spoken cue",
+            "event": "Three chunk IDs move into ranked rows, ordered by computed distinct query-term overlap. Label toy lexical retriever, executed; not semantic search."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B06_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B06.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 18.705333,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B06.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T18:16:42"
+      },
+      "render_duration_s": 18.708333333333332
+    },
+    {
+      "beat_id": "B07",
+      "title": "Build the Context",
+      "visual": "Selected A1 passage moves into a three-zone input: instruction / evidence with source ID / question. Show the exact prompt saved by the executable. Model icon remains locked; context arrow does not enter a training loop.",
+      "narration_text": "Now place the selected passage beside the question and an instruction to use the supplied evidence. Keep its source identifier attached. This retrieval step changes the input, not the generator’s weights during the request. A real system might also filter documents or rerank candidates before building this context. Some RAG systems also train their components.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S1",
+        "S3",
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Selected A1 passage moves into a three-zone input: instruction / evidence with source ID / question. Show the exact prompt saved by the executable. Model icon remains locked; context arrow does not enter a training loop.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Selected A1 passage moves into a three-zone input: instruction / evidence with source ID / question"
+          },
+          {
+            "at": "spoken cue",
+            "event": "Show the exact prompt saved by the executable. Model icon remains locked; context arrow does not enter a training loop."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B07_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B07.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 20.561333,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B07.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T18:16:42"
+      },
+      "render_duration_s": 20.583333333333332
+    },
+    {
+      "beat_id": "B08",
+      "title": "An Answer With Support",
+      "visual": "Display constructed answer key: The Atlas lamp takes three hours to charge [A1]. Connect three hours to exact source sentence; then highlight eight-hour runtime separately. Label Expected answer—not model output.",
+      "narration_text": "Our expected answer is that the Atlas lamp takes three hours to charge, supported by passage A one. This is an answer key, not a recorded model response. Follow the link from the claim to the sentence that supports it. A citation is useful because we can inspect that connection. Its presence alone does not establish that the claim is correct.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S3",
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Display constructed answer key: The Atlas lamp takes three hours to charge [A1]. Connect three hours to exact source sentence; then highlight eight-hour runtime separately. Label Expected answer—not model output.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Display constructed answer key: The Atlas lamp takes three hours to charge [A1]"
+          },
+          {
+            "at": "spoken cue",
+            "event": "Connect three hours to exact source sentence; then highlight eight-hour runtime separately. Label Expected answer—not model output."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B08_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B08.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 19.26,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B08.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T18:16:42"
+      },
+      "render_duration_s": 19.291666666666668
+    },
+    {
+      "beat_id": "B09",
+      "title": "Break the Retrieval",
+      "visual": "Remove A1 and rerun identical code. Show remaining shipping and other-product passages with computed rankings. Expected behavior card: insufficient evidence. Then compare with oracle-context condition restoring A1.",
+      "narration_text": "Now remove the battery passage and run the same search. The system can still return something, but the remaining material does not establish the Atlas charging time. The desired behavior is to report insufficient evidence. To diagnose a failure, give the model the correct passage separately. That helps distinguish retrieval trouble from trouble using the evidence.",
+      "classification": "SHOW",
+      "source_refs": [
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Remove A1 and rerun identical code. Show remaining shipping and other-product passages with computed rankings. Expected behavior card: insufficient evidence. Then compare with oracle-context condition restoring A1.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Remove A1 and rerun identical code"
+          },
+          {
+            "at": "spoken cue",
+            "event": "Show remaining shipping and other-product passages with computed rankings. Expected behavior card: insufficient evidence. Then compare with oracle-context condition restoring A1."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B09_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B09.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 20.518667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B09.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T18:16:42"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Removing A1 is the failure demonstration; empty location is meaningful. Abstention and diagnostic restoration reveal in spoken order after midpoint."
+      },
+      "render_duration_s": 20.541666666666668
+    },
+    {
+      "beat_id": "B10",
+      "title": "Relevant Can Still Be Old",
+      "visual": "Introduce fictional archived v1: five-hour charging. Show old and current versions side by side for at least two seconds. Version/date filter selects current v2; resynchronization arrow updates index, not model.",
+      "narration_text": "An old manual may look extremely relevant. In our constructed example, version one says five hours; version two says three. Search similarity cannot decide which policy or product revision applies. Keep versions and update the searchable collection when sources change. RAG can expose newer information, but it does not make an outdated index current automatically.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S4",
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Introduce fictional archived v1: five-hour charging. Show old and current versions side by side for at least two seconds. Version/date filter selects current v2; resynchronization arrow updates index, not model.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Introduce fictional archived v1: five-hour charging"
+          },
+          {
+            "at": "spoken cue",
+            "event": "Show old and current versions side by side for at least two seconds. Version/date filter selects current v2; resynchronization arrow updates index, not model."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B10_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B10.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 20.710667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B10.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T18:16:42"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Two manual versions held side by side for inspection before the refresh-index route is introduced. Deliberate comparison whitespace."
+      },
+      "render_duration_s": 20.75
+    },
+    {
+      "beat_id": "B11",
+      "title": "Check Both Halves",
+      "visual": "Build evaluation rows progressively: answerable / absent / conflicting. Columns: supporting passage retrieved? answer supported? citation correct? unknown acknowledged? Cells say Test, with no fabricated rates.",
+      "narration_text": "Evaluate the whole chain with questions whose supporting passages you know. Check whether retrieval found the needed evidence, then whether the answer used it correctly. Include questions the collection cannot answer and cases with conflicting documents. Inspect citations as well as wording. A fluent response can hide a retrieval miss or an unsupported conclusion.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S3",
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Build evaluation rows progressively: answerable / absent / conflicting. Columns: supporting passage retrieved? answer supported? citation correct? unknown acknowledged? Cells say Test, with no fabricated rates.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Build evaluation rows progressively: answerable / absent / conflicting"
+          },
+          {
+            "at": "spoken cue",
+            "event": "Columns: supporting passage retrieved? answer supported? citation correct? unknown acknowledged? Cells say Test, with no fabricated rates."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B11_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B11.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 19.793333,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B11.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T18:16:42"
+      },
+      "render_duration_s": 19.833333333333332
+    },
+    {
+      "beat_id": "B12",
+      "title": "When It Earns Its Place",
+      "visual": "Branch from task into external changing knowledge → retrieval; short supplied document → direct context; creative drafting → retrieval optional. Show separate access-control boundary before context assembly; two cards at a time.",
+      "narration_text": "Language models do not need RAG for every task. It is useful when answers depend on an external collection that is large, changing, or specific to an organization. A short document may fit directly in the prompt. Creative drafting may need no lookup. With private documents, check the user’s access permissions before sending passages to the model.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S2",
+        "S4"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Branch from task into external changing knowledge → retrieval; short supplied document → direct context; creative drafting → retrieval optional. Show separate access-control boundary before context assembly; two cards at a time.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Branch from task into external changing knowledge → retrieval; short supplied document → direct context; creative drafting → retrieval optional"
+          },
+          {
+            "at": "spoken cue",
+            "event": "Show separate access-control boundary before context assembly; two cards at a time."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B12_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B12.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 20.134667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B12.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T18:16:42"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Task choices reveal one at a time, then private-document permission boundary appears late. Midpoint intentionally shows two options; final layout inspected."
+      },
+      "render_duration_s": 20.166666666666668
+    },
+    {
+      "beat_id": "B13",
+      "title": "The Verdict",
+      "visual": "Old verdict artifact with four revealed lines: Find relevant evidence / Preserve source context / Generate with support / Test missing and stale evidence.",
+      "narration_text": "RAG gives a language model access to selected external evidence while it answers. Its strength comes from the complete chain: useful sources, effective retrieval, clear context, and a response that stays supported. Adding a search box is only the beginning. Test what happens when the right evidence is missing, misleading, or out of date.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "visual_intent": "Old verdict artifact with four revealed lines: Find relevant evidence / Preserve source context / Generate with support / Test missing and stale evidence.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Old verdict artifact with four revealed lines: Find relevant evidence / Preserve source context / Generate with support / Test missing and stale evidence."
+          },
+          {
+            "at": "spoken cue",
+            "event": ""
+          }
+        ],
+        "lane": "remotion",
+        "motion": "kinetic",
+        "remotion": {
+          "pattern": "ClaudeVerdictArtifact",
+          "props": {
+            "artifactTitle": "RAG · The Verdict",
+            "artifactHeading": "Retrieve. Ground. Verify.",
+            "brandLabel": "",
+            "artifactLines": [
+              "Find relevant evidence",
+              "Preserve source context",
+              "Generate with support",
+              "Test missing and stale evidence"
+            ],
+            "durationSeconds": 19.494667
+          },
+          "rendered": {
+            "out": "media/B13.mp4",
+            "at": "2026-10-23T15:00:18.338194+00:00"
+          }
+        }
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B13.mp3",
+      "estimated_duration_s": 20,
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "User-requested older verdict template with deliberate whitespace."
+      },
+      "actual_duration_s": 19.494667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B13.mp4",
+        "filled_by": "remotion:ClaudeVerdictArtifact",
+        "at": "2026-10-23T18:16:42"
+      },
+      "render_duration_s": 19.5
+    },
+    {
+      "beat_id": "B14",
+      "title": "Your Turn",
+      "visual": "Old composer, greeting Your turn. Type handoff prompt verbatim. Keep @sanjiv chip and rubric lines below it; no corner footer. Output: TRACE each claim / CHECK versions / ADMIT missing evidence.",
+      "narration_text": "Try this prompt: Build a tiny RAG demonstration from three fictional product passages. Show the retrieved passage, the assembled prompt, and an expected answer with a source ID. Then remove the answer passage and explain the correct failure behavior. Label simulated answers clearly. Check whether each claim has support, whether versions match, and whether missing evidence is admitted. Pause here and try it.",
+      "classification": "SHOW",
+      "source_refs": [
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "visual_intent": "Old composer, greeting Your turn. Type handoff prompt verbatim. Keep @sanjiv chip and rubric lines below it; no corner footer. Output: TRACE each claim / CHECK versions / ADMIT missing evidence.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Old composer, greeting Your turn"
+          },
+          {
+            "at": "spoken cue",
+            "event": "Type handoff prompt verbatim. Keep @sanjiv chip and rubric lines below it; no corner footer. Output: TRACE each claim / CHECK versions / ADMIT missing evidence."
+          }
+        ],
+        "lane": "remotion",
+        "motion": "kinetic",
+        "remotion": {
+          "pattern": "ClaudeComposerAsk",
+          "props": {
+            "topic": "DATA SCIENCE · LANGUAGE MODELS",
+            "folderLabel": "@sanjiv",
+            "modelLabel": "Claude",
+            "effortLabel": "",
+            "largeText": true,
+            "greeting": "Your turn.",
+            "segment": "Retrieval Augmented Generation",
+            "command": "Build a tiny RAG demonstration from three fictional product passages. Show the retrieved passage, the assembled prompt, and an expected answer with a source ID. Then remove the answer passage and explain the correct failure behavior. Label simulated answers clearly.",
+            "runningText": "paste this into Claude…",
+            "output": [
+              "TRACE → each claim",
+              "CHECK → source versions",
+              "ADMIT → missing evidence"
+            ],
+            "durationSeconds": 21.756
+          },
+          "rendered": {
+            "out": "media/B14.mp4",
+            "at": "2026-10-23T15:01:12.900827+00:00"
+          }
+        }
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B14.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 21.756,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B14.mp4",
+        "filled_by": "remotion:ClaudeComposerAsk",
+        "at": "2026-10-23T18:16:42"
+      },
+      "render_duration_s": 21.791666666666668
+    },
+    {
+      "beat_id": "B15",
+      "title": "Title Outro",
+      "visual": "Restate exact episode title in old serif poster layout. Centered @sanjiv beneath; crisp pixel mascot; no bottom-right wordmark.",
+      "narration_text": "What Is RAG and Why Do LLMs Need It? This is Sanjiv.",
+      "classification": "SHOW",
+      "source_refs": [],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "visual_intent": "Restate exact episode title in old serif poster layout. Centered @sanjiv beneath; crisp pixel mascot; no bottom-right wordmark.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Restate exact episode title in old serif poster layout"
+          },
+          {
+            "at": "spoken cue",
+            "event": "Centered @sanjiv beneath; crisp pixel mascot; no bottom-right wordmark."
+          }
+        ],
+        "lane": "remotion",
+        "motion": "kinetic",
+        "remotion": {
+          "pattern": "ClaudeTitleOutro",
+          "props": {
+            "title": "What Is RAG and Why Do LLMs Need It?",
+            "slug": "sanjiv-what-is-rag",
+            "handle": "@sanjiv",
+            "mascotGap": 100,
+            "durationSeconds": 5.745333
+          },
+          "rendered": {
+            "out": "media/B15.mp4",
+            "at": "2026-10-23T15:01:28.017080+00:00"
+          }
+        }
+      },
+      "tail_silence_s": 1.5,
+      "audio_file": "mp3/beat-B15.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 5.745333,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B15.mp4",
+        "filled_by": "remotion:ClaudeTitleOutro",
+        "at": "2026-10-23T18:16:42"
+      },
+      "render_duration_s": 5.75
+    }
+  ]
+}
