@@ -1,0 +1,849 @@
+{
+  "metadata": {
+    "title": "RAG Pipeline - Chunking → Retrieval → Context → Generation",
+    "slug": "rag-pipeline",
+    "brand": "sanjiv",
+    "channel": "sanjiv",
+    "engine": "kokoro",
+    "voice_kokoro": "am_onyx",
+    "folderLabel": "@sanjiv",
+    "persona": "Sanjiv",
+    "palette": "claude",
+    "width": 3840,
+    "height": 2160,
+    "fps": 24,
+    "keep_review_labels": false,
+    "footer_wordmark": false,
+    "approval_status": "approved",
+    "template_reference": "books/confusion-matrix/youtube/claude-liam-confusion-matrix",
+    "approval_note": "User approved this episode plan",
+    "build": {
+      "at": "2026-10-24T16:07:08",
+      "cut": "master",
+      "filled": 17,
+      "of": 17,
+      "slates": [],
+      "skin_warnings": []
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "B00",
+      "title": "One Question, Four Stages",
+      "visual": "Namaste, Sanjiv. Composer: Trace one question through a RAG pipeline. Keep @sanjiv chip and agenda Chunk / Retrieve / Assemble / Generate.",
+      "narration_text": "Namaste. This is Sanjiv. Today we shall discuss the RAG pipeline: chunking, retrieval, context, and generation. A useful answer depends on what survives each handoff. Let us follow one question through a fictional product manual, inspect the actual prompt we assemble, and break the pipeline to see where the answer can fail.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S1",
+        "S2"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "visual_intent": "Namaste, Sanjiv. Composer: Trace one question through a RAG pipeline. Keep @sanjiv chip and agenda Chunk / Retrieve / Assemble / Generate.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Namaste, Sanjiv"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal remaining stages in narration order, clear previous detail before replacement, hold completed state."
+          }
+        ],
+        "lane": "remotion",
+        "motion": "kinetic",
+        "remotion": {
+          "pattern": "ClaudeComposerAsk",
+          "props": {
+            "topic": "DATA SCIENCE · LANGUAGE MODELS",
+            "folderLabel": "@sanjiv",
+            "modelLabel": "Claude",
+            "effortLabel": "",
+            "largeText": true,
+            "greeting": "Namaste, Sanjiv",
+            "segment": "The RAG Pipeline",
+            "command": "Trace one question through a RAG pipeline.",
+            "runningText": "following the evidence…",
+            "output": [
+              "CHUNK → preserve meaning",
+              "RETRIEVE → select candidates",
+              "CONTEXT → GENERATION"
+            ],
+            "durationSeconds": 18.598667
+          },
+          "rendered": {
+            "out": "media/B00.mp4",
+            "at": "2026-10-24T15:03:10.335570+00:00"
+          }
+        }
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B00.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 18.598667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B00.mp4",
+        "filled_by": "remotion:ClaudeComposerAsk",
+        "at": "2026-10-24T16:07:08"
+      },
+      "render_duration_s": 18.625
+    },
+    {
+      "beat_id": "B01",
+      "title": "The Big Picture",
+      "visual": "Type RAG retrieves answers. Correct single trigger answers to evidence. Final: RAG retrieves evidence. Context cards: Preserve / Select / Use. Seed rag-pipeline-241026; lead silence0.8s.",
+      "narration_text": "RAG retrieves evidence and supplies it to a model while it answers. The important question is what reaches the model: a useful passage, a fragment missing its condition, or irrelevant text that merely looks related. Each stage needs its own check.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S2"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "visual_intent": "Type RAG retrieves answers. Correct single trigger answers to evidence. Final: RAG retrieves evidence. Context cards: Preserve / Select / Use. Seed rag-pipeline-241026; lead silence0.8s.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Type RAG retrieves answers"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal remaining stages in narration order, clear previous detail before replacement, hold completed state."
+          }
+        ],
+        "lane": "remotion",
+        "motion": "kinetic",
+        "remotion": {
+          "pattern": "BrutalistHesitantWriter",
+          "props": {
+            "text": "RAG retrieves answers.",
+            "triggerWords": "answers",
+            "replacementWords": "evidence",
+            "seed": "rag-pipeline-241026",
+            "fontSize": 72,
+            "mistakeRate": 0,
+            "hesitateWithin": 0,
+            "hesitateBetween": 0,
+            "charMs": 45,
+            "brandLabel": "",
+            "contextTitle": "Follow Every Handoff",
+            "contextItems": [
+              {
+                "label": "Preserve",
+                "detail": "keep meaning together"
+              },
+              {
+                "label": "Select",
+                "detail": "find useful evidence"
+              },
+              {
+                "label": "Use",
+                "detail": "check the answer"
+              }
+            ],
+            "durationSeconds": 16.092
+          },
+          "rendered": {
+            "out": "media/B01.mp4",
+            "at": "2026-10-24T15:03:51.047708+00:00"
+          }
+        }
+      },
+      "lead_silence_s": 0.8,
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B01.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 16.092,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B01.mp4",
+        "filled_by": "remotion:BrutalistHesitantWriter",
+        "at": "2026-10-24T16:07:08"
+      },
+      "render_duration_s": 16.125
+    },
+    {
+      "beat_id": "B02",
+      "title": "Preparation and Question Time",
+      "visual": "Four-stage route in a two-row composition: preparation document→chunks→index; question time query→retrieval→context→generation. Clear labels before adding stage detail.",
+      "narration_text": "First, distinguish preparation from question time. We parse documents, create chunks, and build a searchable index before questions arrive, then update it when sources change. At question time, we retrieve candidates, assemble selected evidence into context, and generate an answer. Chunking belongs to preparation, although a system can also fetch neighboring material during retrieval.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S1",
+        "S5"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Four-stage route in a two-row composition: preparation document→chunks→index; question time query→retrieval→context→generation. Clear labels before adding stage detail.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Four-stage route in a two-row composition: preparation document→chunks→index; question time query→retrieval→context→generation"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal remaining stages in narration order, clear previous detail before replacement, hold completed state."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B02_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B02.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 20.881958,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B02.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T16:07:08"
+      },
+      "render_duration_s": 20.916666666666668
+    },
+    {
+      "beat_id": "B03",
+      "title": "The Source and the Question",
+      "visual": "Show fictional Atlas reset passage sentence by sentence. Question: Can I reset Atlas offline without losing saved settings? Accent offline and preserves. Label Fictional manual throughout example.",
+      "narration_text": "Our fictional Atlas manual says: To reset Atlas, hold its button for ten seconds. This works only in offline mode and preserves saved settings. The question asks whether an offline reset loses those settings. A good answer needs the product, the action, and the condition together. The word preserves carries the crucial consequence.",
+      "classification": "SHOW",
+      "source_refs": [
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Show fictional Atlas reset passage sentence by sentence. Question: Can I reset Atlas offline without losing saved settings? Accent offline and preserves. Label Fictional manual throughout example.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Show fictional Atlas reset passage sentence by sentence"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal remaining stages in narration order, clear previous detail before replacement, hold completed state."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B03_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B03.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 18.278667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B03.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T16:07:08"
+      },
+      "render_duration_s": 18.291666666666668
+    },
+    {
+      "beat_id": "B04",
+      "title": "Chunking Can Break the Meaning",
+      "visual": "Cut passage into A1a first sentence / A1b second sentence. Slide panels apart; connector from This to reset breaks. Show missing condition in first chunk and missing referent in second.",
+      "narration_text": "Suppose a sentence splitter separates those two sentences. The first chunk explains the button action but loses the offline condition and the settings guarantee. The second starts with this, whose reference is now outside the chunk. Both fragments contain useful words. Neither is as self-contained as the original passage, and retrieving just one can leave the answer incomplete.",
+      "classification": "SHOW",
+      "source_refs": [
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Cut passage into A1a first sentence / A1b second sentence. Slide panels apart; connector from This to reset breaks. Show missing condition in first chunk and missing referent in second.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Cut passage into A1a first sentence / A1b second sentence"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal remaining stages in narration order, clear previous detail before replacement, hold completed state."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B04_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B04.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 20.305958,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B04.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T16:07:08"
+      },
+      "render_duration_s": 20.333333333333332
+    },
+    {
+      "beat_id": "B05",
+      "title": "Preserve the Unit of Meaning",
+      "visual": "Rejoin A1a/A1b into A1. Attach ID, Atlas/current/Reset metadata. Brief overlapping-window illustration then clear. No fixed token-size recommendation.",
+      "narration_text": "For this short passage, keep the two sentences together and retain the section heading and source identifier. Longer documents may need bounded chunks, overlap, or neighboring passages. Overlap can preserve boundary context, but also repeats text. Choose a strategy that respects the document structure and test whether the resulting chunks support your actual questions.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S1",
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Rejoin A1a/A1b into A1. Attach ID, Atlas/current/Reset metadata. Brief overlapping-window illustration then clear. No fixed token-size recommendation.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Rejoin A1a/A1b into A1"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal remaining stages in narration order, clear previous detail before replacement, hold completed state."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B05_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B05.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 20.198667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B05.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T16:07:08"
+      },
+      "render_duration_s": 20.208333333333332
+    },
+    {
+      "beat_id": "B06",
+      "title": "Index and Retrieve",
+      "visual": "Chunk→search index; query enters from above. Candidate tray A1,A2,B1. Alternate lexical/dense labels, then show product/current eligibility. Keep scores for next beat only.",
+      "narration_text": "An index makes chunks searchable. Retrieval can use lexical matching, dense embeddings, or a combination. Metadata can restrict results to the right product, version, and authorized sources. The result is a candidate list, not a finished answer. A reranker can inspect query and passage pairs more closely before we decide which candidates to send onward.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S3",
+        "S5"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Chunk→search index; query enters from above. Candidate tray A1,A2,B1. Alternate lexical/dense labels, then show product/current eligibility. Keep scores for next beat only.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Chunk→search index; query enters from above"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal remaining stages in narration order, clear previous detail before replacement, hold completed state."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B06_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B06.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 20.22,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B06.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T16:07:08"
+      },
+      "render_duration_s": 20.25
+    },
+    {
+      "beat_id": "B07",
+      "title": "A Retriever We Can Inspect",
+      "visual": "Label Executed keyword-overlap toy — not BM25 or embeddings. Show query terms atlas/reset/offline/settings; split2/2 with A1a tie-break; repaired eligible A1=4,A2=1. Sequential comparison, not simultaneous dashboard.",
+      "narration_text": "Our Python demonstration counts four selected query terms: Atlas, reset, offline, and settings. With the bad split, each sentence scores two, and an identifier tie-break selects the first. Keeping the passage together produces four matches. After filtering to Atlas, the update passage scores one. This transparent toy demonstrates the handoff; it is not an embedding retriever or a production relevance model.",
+      "classification": "SHOW",
+      "source_refs": [
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Label Executed keyword-overlap toy — not BM25 or embeddings. Show query terms atlas/reset/offline/settings; split2/2 with A1a tie-break; repaired eligible A1=4,A2=1. Sequential comparison, not simultaneous dashboard.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Label Executed keyword-overlap toy — not BM25 or embeddings"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal remaining stages in narration order, clear previous detail before replacement, hold completed state."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B07_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B07.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 22.694667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B07.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T16:07:08"
+      },
+      "render_duration_s": 22.708333333333332
+    },
+    {
+      "beat_id": "B08",
+      "title": "Candidates Are Not Yet Context",
+      "visual": "A1 moves from candidate tray into selected evidence; A2 stays behind. Show optional rerank and deduplicate as distinct stages, with no fabricated results. Budget illustration labeled conceptual.",
+      "narration_text": "Retrieval and context selection are different decisions. A larger candidate pool gives the next stage options, but sending every candidate can add duplicates and distractions. In this tiny example, we select the highest ranked eligible passage. In a larger system, test reranking, deduplication, and evidence coverage while staying within the model’s input and output budget.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S3",
+        "S5",
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "A1 moves from candidate tray into selected evidence; A2 stays behind. Show optional rerank and deduplicate as distinct stages, with no fabricated results. Budget illustration labeled conceptual.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "A1 moves from candidate tray into selected evidence; A2 stays behind"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal remaining stages in narration order, clear previous detail before replacement, hold completed state."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B08_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B08.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 21.18,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B08.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T16:07:08"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Reviewed rendered midpoint and 85% frame: the two candidates appear first, then selected context and its connecting arrow enter on the spoken cue. The lower space is reserved for this staged explanation."
+      },
+      "render_duration_s": 21.208333333333332
+    },
+    {
+      "beat_id": "B09",
+      "title": "Assemble the Actual Prompt",
+      "visual": "Reveal exact excerpt from evidence/assembled-prompt.txt in three stacked panels: instructions / evidence[A1] / question. Only one panel expanded at a time; source ID remains attached.",
+      "narration_text": "Now inspect what the model would receive. Instructions ask it to answer from evidence, cite source identifiers, and acknowledge insufficient support. The evidence section contains passage A1, with its product, version, and reset text. The question follows separately. Our script actually assembles this prompt. Keeping the sections distinct helps us inspect the handoff; formatting alone does not guarantee compliance.",
+      "classification": "SHOW",
+      "source_refs": [
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Reveal exact excerpt from evidence/assembled-prompt.txt in three stacked panels: instructions / evidence[A1] / question. Only one panel expanded at a time; source ID remains attached.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Reveal exact excerpt from evidence/assembled-prompt"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal remaining stages in narration order, clear previous detail before replacement, hold completed state."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B09_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B09.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 22.268,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B09.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T16:07:08"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Reviewed rendered midpoint and later frame: instructions, evidence and question replace one another in a single readable panel; the assembled-input summary appears below on its cue. Intentional sequential disclosure."
+      },
+      "render_duration_s": 22.291666666666668
+    },
+    {
+      "beat_id": "B10",
+      "title": "Spend Context Carefully",
+      "visual": "Limited input tray: instructions/question, evidence, output reserve. No exact token totals. Remove duplicate passage; keep condition highlighted. Show measured evaluation rather than universal placement rule.",
+      "narration_text": "The context window is a capacity limit, not a promise that every supplied detail will be used well. Reserve room for the answer and avoid filling the input with repeated or weakly relevant passages. Research has found position effects in long contexts. Test your own model and questions rather than assuming one ordering or one chunk size always wins.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S4",
+        "S5"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Limited input tray: instructions/question, evidence, output reserve. No exact token totals. Remove duplicate passage; keep condition highlighted. Show measured evaluation rather than universal placement rule.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Limited input tray: instructions/question, evidence, output reserve"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal remaining stages in narration order, clear previous detail before replacement, hold completed state."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B10_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B10.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 19.942667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B10.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T16:07:08"
+      },
+      "render_duration_s": 19.958333333333332
+    },
+    {
+      "beat_id": "B11",
+      "title": "Generate, Then Check the Claim",
+      "visual": "Assembled input→model→answer target. Persistent Authored answer target — not model output. Exact target from results.json; draw citation connector to preserves saved settings in A1.",
+      "narration_text": "A language model generates its response from the assembled input. Our displayed answer is an authored target, not a model run: Yes, in offline mode, hold the Atlas button for ten seconds; the reset preserves saved settings. The citation points to A1. Check that the cited passage supports the condition and consequence, rather than merely mentioning the product.",
+      "classification": "SHOW",
+      "source_refs": [
+        "S2",
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Assembled input→model→answer target. Persistent Authored answer target — not model output. Exact target from results.json; draw citation connector to preserves saved settings in A1.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Assembled input→model→answer target"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal remaining stages in narration order, clear previous detail before replacement, hold completed state."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B11_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B11.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 20.326667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B11.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T16:07:08"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Reviewed rendered midpoint and later frame: authored answer appears before its supporting passage. Lower space is reserved for the evidence card and separated connecting arrow; spacing repaired and re-rendered."
+      },
+      "render_duration_s": 20.333333333333332
+    },
+    {
+      "beat_id": "B12",
+      "title": "Remove the Evidence",
+      "visual": "Remove A1 from collection. Executed retrieval now selects A2 Updates. Show actual missing-evidence prompt excerpt and authored insufficient-evidence target. No simulated model chat presented as real.",
+      "narration_text": "Now remove A1 and rerun the same code. Retrieval still returns the Atlas update passage, but that passage does not answer the reset question. Our expected behavior is to acknowledge insufficient evidence. A nonempty search result is not enough. This test exposes an important failure: the pipeline can continue successfully as software while having no basis for the requested answer.",
+      "classification": "SHOW",
+      "source_refs": [
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Remove A1 from collection. Executed retrieval now selects A2 Updates. Show actual missing-evidence prompt excerpt and authored insufficient-evidence target. No simulated model chat presented as real.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Remove A1 from collection"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal remaining stages in narration order, clear previous detail before replacement, hold completed state."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B12_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B12.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 21.990667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B12.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T16:07:08"
+      },
+      "render_duration_s": 22.0
+    },
+    {
+      "beat_id": "B13",
+      "title": "Locate the Failing Stage",
+      "visual": "Four sequential checkpoints: chunk contains claim+condition; retrieval finds it; context retains it; answer uses it. Show correct-passage diagnostic directly into context, labeled diagnostic, not repair guarantee.",
+      "narration_text": "Debug the stages separately. Did chunking preserve the needed fact and its condition? Did retrieval find that chunk? Did context assembly keep it? Did generation use it correctly? As a diagnostic, supply the correct passage directly. If the answer still fails, investigate the prompt or generation stage. If it improves, investigate the earlier retrieval and selection decisions.",
+      "classification": "SHOW",
+      "source_refs": [
+        "E1",
+        "S5"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Four sequential checkpoints: chunk contains claim+condition; retrieval finds it; context retains it; answer uses it. Show correct-passage diagnostic directly into context, labeled diagnostic, not repair guarantee.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Four sequential checkpoints: chunk contains claim+condition; retrieval finds it; context retains it; answer uses it"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal remaining stages in narration order, clear previous detail before replacement, hold completed state."
+          }
+        ],
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B13_Scene"
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B13.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 20.497958,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B13.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-24T16:07:08"
+      },
+      "render_duration_s": 20.5
+    },
+    {
+      "beat_id": "B14",
+      "title": "The Verdict",
+      "visual": "Older artifact layout with lines Preserve meaning / Retrieve candidates / Assemble evidence / Verify the answer. No recurring footer.",
+      "narration_text": "A RAG pipeline is a chain of evidence handoffs. Chunking preserves meaning, retrieval finds candidates, context assembly selects what the model can use, and generation turns that input into an answer. Evaluate the whole chain, including missing evidence, and keep enough trace information to discover where a useful fact was lost.",
+      "classification": "SHOW",
+      "source_refs": [
+        "E1",
+        "S2"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "visual_intent": "Older artifact layout with lines Preserve meaning / Retrieve candidates / Assemble evidence / Verify the answer. No recurring footer.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Older artifact layout with lines Preserve meaning / Retrieve candidates / Assemble evidence / Verify the answer"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal remaining stages in narration order, clear previous detail before replacement, hold completed state."
+          }
+        ],
+        "lane": "remotion",
+        "motion": "kinetic",
+        "remotion": {
+          "pattern": "ClaudeVerdictArtifact",
+          "props": {
+            "artifactTitle": "RAG Pipeline · The Verdict",
+            "artifactHeading": "Follow the Evidence",
+            "brandLabel": "",
+            "artifactLines": [
+              "Preserve meaning",
+              "Retrieve candidates",
+              "Assemble evidence",
+              "Verify the answer"
+            ],
+            "durationSeconds": 19.217333
+          },
+          "rendered": {
+            "out": "media/B14.mp4",
+            "at": "2026-10-24T15:04:38.882516+00:00"
+          }
+        }
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B14.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 19.217333,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B14.mp4",
+        "filled_by": "remotion:ClaudeVerdictArtifact",
+        "at": "2026-10-24T16:07:08"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Reviewed both rendered samples: preserves the older template verdict artifact card with four concise summary lines and surrounding whitespace, as requested."
+      },
+      "render_duration_s": 19.25
+    },
+    {
+      "beat_id": "B15",
+      "title": "Your Turn",
+      "visual": "Your turn. Exact spoken prompt in composer; @sanjiv chip; rubric Preserve condition / Trace source ID / Test missing evidence.",
+      "narration_text": "Try this prompt: Build a tiny RAG pipeline from a fictional two-sentence manual. Compare sentence splitting with a chunk that keeps the condition. Show retrieved IDs and the assembled prompt. Then remove the answer passage and describe the expected failure behavior. Label authored answers clearly. Check whether the condition survives, whether citations trace to evidence, and whether missing support is admitted.",
+      "classification": "SHOW",
+      "source_refs": [
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "visual_intent": "Your turn. Exact spoken prompt in composer; @sanjiv chip; rubric Preserve condition / Trace source ID / Test missing evidence.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Your turn"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal remaining stages in narration order, clear previous detail before replacement, hold completed state."
+          }
+        ],
+        "lane": "remotion",
+        "motion": "kinetic",
+        "remotion": {
+          "pattern": "ClaudeComposerAsk",
+          "props": {
+            "topic": "DATA SCIENCE · LANGUAGE MODELS",
+            "folderLabel": "@sanjiv",
+            "modelLabel": "Claude",
+            "effortLabel": "",
+            "largeText": true,
+            "greeting": "Your turn.",
+            "segment": "The RAG Pipeline",
+            "command": "Build a tiny RAG pipeline from a fictional two-sentence manual. Compare sentence splitting with a chunk that keeps the condition. Show retrieved IDs and the assembled prompt. Then remove the answer passage and describe the expected failure behavior. Label authored answers clearly.",
+            "runningText": "paste this into Claude…",
+            "output": [
+              "PRESERVE → the condition",
+              "TRACE → the source ID",
+              "TEST → missing evidence"
+            ],
+            "durationSeconds": 21.969333
+          },
+          "rendered": {
+            "out": "media/B15.mp4",
+            "at": "2026-10-24T15:05:28.718410+00:00"
+          }
+        }
+      },
+      "tail_silence_s": 0.7,
+      "audio_file": "mp3/beat-B15.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 21.969333,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B15.mp4",
+        "filled_by": "remotion:ClaudeComposerAsk",
+        "at": "2026-10-24T16:07:08"
+      },
+      "render_duration_s": 22.0
+    },
+    {
+      "beat_id": "B16",
+      "title": "RAG Pipeline",
+      "visual": "Restate RAG Pipeline — Chunking → Retrieval → Context → Generation in old title layout; centered @sanjiv and mascot; no bottom-right footer.",
+      "narration_text": "This is Sanjiv. Chunking, retrieval, context, and generation: follow the evidence through every stage, then check the answer it supports.",
+      "classification": "SHOW",
+      "source_refs": [
+        "E1"
+      ],
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "visual_intent": "Restate RAG Pipeline — Chunking → Retrieval → Context → Generation in old title layout; centered @sanjiv and mascot; no bottom-right footer.",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Restate RAG Pipeline — Chunking → Retrieval → Context → Generation in old title layout; centered @sanjiv and mascot; no bottom-right footer"
+          },
+          {
+            "at": "spoken cues",
+            "event": "Reveal remaining stages in narration order, clear previous detail before replacement, hold completed state."
+          }
+        ],
+        "lane": "remotion",
+        "motion": "kinetic",
+        "remotion": {
+          "pattern": "ClaudeTitleOutro",
+          "props": {
+            "title": "RAG Pipeline - Chunking → Retrieval → Context → Generation",
+            "slug": "sanjiv-rag-pipeline",
+            "handle": "@sanjiv",
+            "mascotGap": 100,
+            "durationSeconds": 9.457958
+          },
+          "rendered": {
+            "out": "media/B16.mp4",
+            "at": "2026-10-24T15:05:54.045139+00:00"
+          }
+        }
+      },
+      "tail_silence_s": 1.5,
+      "audio_file": "mp3/beat-B16.mp3",
+      "estimated_duration_s": 20,
+      "actual_duration_s": 9.457958,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B16.mp4",
+        "filled_by": "remotion:ClaudeTitleOutro",
+        "at": "2026-10-24T16:07:08"
+      },
+      "render_duration_s": 9.458333333333334
+    }
+  ]
+}

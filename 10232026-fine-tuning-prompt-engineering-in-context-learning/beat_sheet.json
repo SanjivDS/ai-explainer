@@ -1,0 +1,825 @@
+{
+  "metadata": {
+    "title": "Fine-Tuning vs Prompt Engineering vs In-Context Learning",
+    "slug": "fine-tuning-prompt-engineering-in-context-learning",
+    "brand": "sanjiv",
+    "channel": "sanjiv",
+    "engine": "kokoro",
+    "voice_kokoro": "am_onyx",
+    "folderLabel": "@sanjiv",
+    "persona": "Sanjiv",
+    "palette": "claude",
+    "width": 3840,
+    "height": 2160,
+    "fps": 24,
+    "keep_review_labels": false,
+    "footer_wordmark": false,
+    "approval_status": "approved",
+    "template_reference": "books/confusion-matrix/youtube/claude-liam-confusion-matrix",
+    "approval_note": "User approved on 2026-10-22",
+    "build": {
+      "at": "2026-10-23T09:57:31",
+      "cut": "master",
+      "filled": 17,
+      "of": 17,
+      "slates": [],
+      "skin_warnings": []
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "B00",
+      "title": "The Question",
+      "narration_text": "Bonjour. This is Sanjiv. Today we shall discuss fine-tuning, prompt engineering, and in-context learning. They can all change how a language model behaves, but they do not change the same thing. Let us route one support ticket three ways, follow what changes inside the system, and decide what evidence would justify each approach.",
+      "tail_silence_s": 0.7,
+      "classification": "CARD",
+      "estimated_duration_s": 14.0,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "lane": "remotion",
+        "motion": "kinetic",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Open on Bonjour, Sanjiv. Type the request: Compare instructions, examples in context, and fine-tuning using one ticket-routing task."
+          },
+          {
+            "at": "spoken mechanism",
+            "event": "Reveal @sanjiv composer chip and agenda lines: Instruct / Demonstrate / Train. No corner footer."
+          }
+        ],
+        "visual_intent": "Open on Bonjour, Sanjiv. Type the request: Compare instructions, examples in context, and fine-tuning using one ticket-routing task. Reveal @sanjiv composer chip and agenda lines: Instruct / Demonstrate / Train. No corner footer.",
+        "remotion": {
+          "pattern": "ClaudeComposerAsk",
+          "props": {
+            "topic": "DATA SCIENCE · LANGUAGE MODELS",
+            "folderLabel": "@sanjiv",
+            "modelLabel": "Claude",
+            "effortLabel": "",
+            "largeText": true,
+            "greeting": "Bonjour, Sanjiv",
+            "segment": "Adapting Language Models",
+            "command": "Compare instructions, examples in context, and fine-tuning using one ticket-routing task.",
+            "runningText": "following what changes…",
+            "output": [
+              "INSTRUCT → define the task",
+              "DEMONSTRATE → examples in context",
+              "TRAIN → adapt parameters"
+            ],
+            "durationSeconds": 18.726667
+          },
+          "rendered": {
+            "out": "media/B00.mp4",
+            "at": "2026-10-23T00:32:51.926759+00:00"
+          }
+        }
+      },
+      "audio_file": "mp3/beat-B00.mp3",
+      "source_refs": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "actual_duration_s": 18.726667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B00.mp4",
+        "filled_by": "remotion:ClaudeComposerAsk",
+        "at": "2026-10-23T09:57:31"
+      },
+      "render_duration_s": 18.75
+    },
+    {
+      "beat_id": "B01",
+      "title": "The Big Picture",
+      "narration_text": "Adaptation changes context or trained parameters. Instructions and examples guide the model through its input. Fine-tuning trains a lasting parameter change. These approaches can work together, so the useful question is what your task needs and how you will test it.",
+      "tail_silence_s": 0.7,
+      "classification": "CARD",
+      "estimated_duration_s": 17.6,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "lane": "remotion",
+        "motion": "kinetic",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Old-template overview types: Adaptation changes weights. Correct the single token weights to context or trained parameters."
+          },
+          {
+            "at": "spoken mechanism",
+            "event": "Hold final sentence: Adaptation changes context or trained parameters. Use seed 221026 and lead silence 0.8 seconds; verify the correction before the cut."
+          }
+        ],
+        "visual_intent": "Old-template overview types: Adaptation changes weights. Correct the single token weights to context or trained parameters. Hold final sentence: Adaptation changes context or trained parameters. Use seed 221026 and lead silence 0.8 seconds; verify the correction before the cut.",
+        "remotion": {
+          "pattern": "BrutalistHesitantWriter",
+          "props": {
+            "text": "Adaptation changes weights.",
+            "triggerWords": "weights",
+            "replacementWords": "context or trained parameters",
+            "seed": "adaptation-221026",
+            "fontSize": 72,
+            "mistakeRate": 0,
+            "hesitateWithin": 0,
+            "hesitateBetween": 0,
+            "charMs": 45,
+            "brandLabel": "",
+            "contextTitle": "Two Places to Adapt",
+            "contextItems": [
+              {
+                "label": "Input",
+                "detail": "instructions and examples"
+              },
+              {
+                "label": "Parameters",
+                "detail": "updates learned in training"
+              },
+              {
+                "label": "Evidence",
+                "detail": "held-out task evaluation"
+              }
+            ],
+            "durationSeconds": 16.646667
+          },
+          "rendered": {
+            "out": "media/B01.mp4",
+            "at": "2026-10-23T00:33:34.621720+00:00"
+          }
+        }
+      },
+      "lead_silence_s": 0.8,
+      "audio_file": "mp3/beat-B01.mp3",
+      "source_refs": [
+        "S1",
+        "S2"
+      ],
+      "actual_duration_s": 16.646667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B01.mp4",
+        "filled_by": "remotion:BrutalistHesitantWriter",
+        "at": "2026-10-23T09:57:31"
+      },
+      "render_duration_s": 16.666666666666668
+    },
+    {
+      "beat_id": "B02",
+      "title": "Two Places to Change Behavior",
+      "narration_text": "Start with two places to intervene. In the top lane, change the information supplied to a model whose parameters stay fixed during the request. In the bottom lane, run training to change parameters, then use the saved model. Prompt engineering is the practice of designing inputs. Few-shot in-context learning uses demonstrations inside those inputs. The categories overlap.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 18.0,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B02_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Draw two separated lanes: inference context flowing into a model, and training data flowing through loss and optimizer to saved parameters."
+          },
+          {
+            "at": "spoken mechanism",
+            "event": "Place instructions and demonstrations in context lane; fine-tuning in parameter lane. Add bracket: examples are also a prompt-design choice. Keep arrows outside text."
+          }
+        ],
+        "visual_intent": "Draw two separated lanes: inference context flowing into a model, and training data flowing through loss and optimizer to saved parameters. Place instructions and demonstrations in context lane; fine-tuning in parameter lane. Add bracket: examples are also a prompt-design choice. Keep arrows outside text."
+      },
+      "audio_file": "mp3/beat-B02.mp3",
+      "source_refs": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "actual_duration_s": 20.753333,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B02.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T09:57:31"
+      },
+      "render_duration_s": 20.791666666666668
+    },
+    {
+      "beat_id": "B03",
+      "title": "One Task, One Answer Key",
+      "narration_text": "Our task is support-ticket routing. Money issues go to billing. Sign-in issues go to access. The ticket says, I was charged twice. Under this invented policy, the expected label is billing. That is an answer key, not a recorded model response. Keeping the task fixed lets us compare adaptation methods without pretending we have measured a winner.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 18.8,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B03_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Reveal constructed task policy: money issues → BILLING; sign-in issues → ACCESS. Then reveal ticket: I was charged twice."
+          },
+          {
+            "at": "spoken mechanism",
+            "event": "Move ticket beside an answer-key card labeled BILLING; label prominently: Constructed example — expected answer, not model output."
+          }
+        ],
+        "visual_intent": "Reveal constructed task policy: money issues → BILLING; sign-in issues → ACCESS. Then reveal ticket: I was charged twice. Move ticket beside an answer-key card labeled BILLING; label prominently: Constructed example — expected answer, not model output."
+      },
+      "audio_file": "mp3/beat-B03.mp3",
+      "source_refs": [
+        "evidence/prompts.json"
+      ],
+      "actual_duration_s": 19.004,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B03.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T09:57:31"
+      },
+      "render_duration_s": 19.041666666666668
+    },
+    {
+      "beat_id": "B04",
+      "title": "Prompt Engineering: State the Rule",
+      "narration_text": "First, make the instruction precise. Classify the ticket as billing or access. Define what each label means. Ask for exactly one label, then provide the ticket. We have changed the input, not trained the network. This version has no worked examples, so it is a zero-shot prompt. Clear instructions create a testable baseline; they do not guarantee correct answers.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 19.2,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B04_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Build a prompt specimen one block at a time, not a chat response: instruction, label definitions, output constraint, ticket."
+          },
+          {
+            "at": "spoken mechanism",
+            "event": "Show exact specimen from evidence/prompts.json; accent the added rule and one-label output constraint. Model parameter tile remains locked."
+          }
+        ],
+        "visual_intent": "Build a prompt specimen one block at a time, not a chat response: instruction, label definitions, output constraint, ticket. Show exact specimen from evidence/prompts.json; accent the added rule and one-label output constraint. Model parameter tile remains locked."
+      },
+      "audio_file": "mp3/beat-B04.mp3",
+      "source_refs": [
+        "S4",
+        "evidence/prompts.json"
+      ],
+      "actual_duration_s": 19.430667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B04.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T09:57:31"
+      },
+      "render_duration_s": 19.458333333333332
+    },
+    {
+      "beat_id": "B05",
+      "title": "In-Context Learning: Show the Pattern",
+      "narration_text": "Now add demonstrations before the new ticket. I need a refund maps to billing. I cannot sign in maps to access. The model can use those pairs to infer the intended pattern while processing this request. This is the few-shot form of in-context learning. Selecting those examples is also prompt engineering. We have added context, not a gradient update.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 23.2,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B05_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Retain compact rule header; insert two complete demonstrations from prompts.json before the new ticket."
+          },
+          {
+            "at": "spoken mechanism",
+            "event": "Highlight example input and label together, one pair at a time. Reveal unanswered query with question mark, not fabricated output. Model stays locked."
+          }
+        ],
+        "visual_intent": "Retain compact rule header; insert two complete demonstrations from prompts.json before the new ticket. Highlight example input and label together, one pair at a time. Reveal unanswered query with question mark, not fabricated output. Model stays locked."
+      },
+      "audio_file": "mp3/beat-B05.mp3",
+      "source_refs": [
+        "S1",
+        "evidence/prompts.json"
+      ],
+      "actual_duration_s": 19.366667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B05.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T09:57:31"
+      },
+      "render_duration_s": 19.375
+    },
+    {
+      "beat_id": "B06",
+      "title": "What Learning Means Here",
+      "narration_text": "The word learning can be misleading here. The examples influence internal activations and predictions, while the trained parameters remain unchanged during ordinary inference. Remove the examples from a later request, and that request no longer contains their guidance. An application might store and resend them, but storage is separate from training. Terminology varies; here we focus on learning a task from demonstrations in context.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 21.2,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B06_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Animate example tokens and query entering a fixed model; internal activation tiles change while parameter tile remains locked."
+          },
+          {
+            "at": "spoken mechanism",
+            "event": "Remove demonstrations from a second request; show its different context and an unknown response. Caption: no parameter update from this inference step."
+          }
+        ],
+        "visual_intent": "Animate example tokens and query entering a fixed model; internal activation tiles change while parameter tile remains locked. Remove demonstrations from a second request; show its different context and an unknown response. Caption: no parameter update from this inference step."
+      },
+      "audio_file": "mp3/beat-B06.mp3",
+      "source_refs": [
+        "S1"
+      ],
+      "actual_duration_s": 22.801958,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B06.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T09:57:31"
+      },
+      "render_duration_s": 22.833333333333332
+    },
+    {
+      "beat_id": "B07",
+      "title": "Fine-Tuning: Train on Examples",
+      "narration_text": "For fine-tuning, start with an already trained model and continue training on task data. In supervised fine-tuning, examples supply target responses. A loss measures how the predictions disagree with those targets, and an optimizer updates trainable parameters. Save the result, and later requests can use that adapted model. The training examples need not be pasted into every inference prompt.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 20.4,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B07_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Separate labeled training pairs from the inference prompt. Send pairs through prediction → target comparison → loss → optimizer."
+          },
+          {
+            "at": "spoken mechanism",
+            "event": "Only the optimizer arrow changes trainable parameter tiles. Save a new checkpoint; move checkpoint into a separate inference lane."
+          }
+        ],
+        "visual_intent": "Separate labeled training pairs from the inference prompt. Send pairs through prediction → target comparison → loss → optimizer. Only the optimizer arrow changes trainable parameter tiles. Save a new checkpoint; move checkpoint into a separate inference lane."
+      },
+      "audio_file": "mp3/beat-B07.mp3",
+      "source_refs": [
+        "S2"
+      ],
+      "actual_duration_s": 21.798667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B07.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T09:57:31"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Progressive explanation: upper prediction/loss row precedes the optimizer/checkpoint row at its spoken cue. Reviewed full scene at 15/50/85; lower area intentionally reserved."
+      },
+      "render_duration_s": 21.833333333333332
+    },
+    {
+      "beat_id": "B08",
+      "title": "One Update You Can Calculate",
+      "narration_text": "Here is a tiny calculation that makes a parameter update visible. This is a toy binary classifier, not a language model. Its weight starts at zero point four. One gradient step raises the target probability from about sixty percent to about sixty-five percent. The loss on this example falls. That demonstrates an update, not generalization: success on unseen tickets still needs testing.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 18.4,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B08_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Use executed evidence/results.json. Clearly label Toy binary classifier — not an LLM. Show x=1, target=1, weight .4, sigmoid prediction .5987."
+          },
+          {
+            "at": "spoken mechanism",
+            "event": "Reveal learning rate .5 and gradient −.4013, then weight .6007 and prediction .6458. Loss moves .5130→.4373 approximately; use exact generated rounding. Keep equation and value zones separate."
+          }
+        ],
+        "visual_intent": "Use executed evidence/results.json. Clearly label Toy binary classifier — not an LLM. Show x=1, target=1, weight .4, sigmoid prediction .5987. Reveal learning rate .5 and gradient −.4013, then weight .6007 and prediction .6458. Loss moves .5130→.4373 approximately; use exact generated rounding. Keep equation and value zones separate."
+      },
+      "audio_file": "mp3/beat-B08.mp3",
+      "source_refs": [
+        "evidence/results.json"
+      ],
+      "actual_duration_s": 21.649958,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B08.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T09:57:31"
+      },
+      "render_duration_s": 21.666666666666668
+    },
+    {
+      "beat_id": "B09",
+      "title": "Fine-Tuning Can Train an Adapter",
+      "narration_text": "Fine-tuning does not always update every original weight. With LoRA, the base weights remain frozen while smaller update matrices are trained. The adapter and base together define the adapted behavior. So frozen base weights alone do not prove that no training happened. Ask whether any parameters were optimized. Ordinary text prompting and training a parameterized adapter are different operations.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 19.6,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B09_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Draw full tuning with editable model weights, then LoRA with a frozen base path plus a small trainable adapter path."
+          },
+          {
+            "at": "spoken mechanism",
+            "event": "Save adapter separately and reconnect it with its matching base. Mark both as training; no performance or size percentage claims."
+          }
+        ],
+        "visual_intent": "Draw full tuning with editable model weights, then LoRA with a frozen base path plus a small trainable adapter path. Save adapter separately and reconnect it with its matching base. Mark both as training; no performance or size percentage claims."
+      },
+      "audio_file": "mp3/beat-B09.mp3",
+      "source_refs": [
+        "S3"
+      ],
+      "actual_duration_s": 21.649958,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B09.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T09:57:31"
+      },
+      "render_duration_s": 21.666666666666668
+    },
+    {
+      "beat_id": "B10",
+      "title": "Combine the Methods",
+      "narration_text": "A fine-tuned model still receives a prompt. That prompt can still define the task, constrain the response, and include examples. You might train recurring behavior into an adapter, then supply request-specific instructions at inference time. These are compatible choices. The training change persists in the saved parameters; the particular instructions and demonstrations apply when they are present in the input.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 20.0,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B10_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Bring saved adapted model into inference lane. Add instruction block, optional demonstration block, then new ticket."
+          },
+          {
+            "at": "spoken mechanism",
+            "event": "Illuminate inputs sequentially and hold combined diagram; show no optimizer at inference."
+          }
+        ],
+        "visual_intent": "Bring saved adapted model into inference lane. Add instruction block, optional demonstration block, then new ticket. Illuminate inputs sequentially and hold combined diagram; show no optimizer at inference."
+      },
+      "audio_file": "mp3/beat-B10.mp3",
+      "source_refs": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "actual_duration_s": 21.82,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B10.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T09:57:31"
+      },
+      "render_duration_s": 21.833333333333332
+    },
+    {
+      "beat_id": "B11",
+      "title": "A Conflicting Demonstration",
+      "narration_text": "Now stress-test the setup. The written rule says refunds belong to billing, but one demonstration labels a refund as access. The prompt sends conflicting signals. Which signal will dominate is something to measure, not assume. Even with consistent labels, example order can affect results. More examples are not automatically better; check their correctness, coverage, and sensitivity to rearrangement.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 19.2,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B11_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Show rule money→BILLING beside deliberately conflicting demonstration I need a refund→ACCESS; clearly label Conflict test, not model result."
+          },
+          {
+            "at": "spoken mechanism",
+            "event": "Mark contradiction, then reveal two alternative example orderings and a test checklist. Do not invent responses or accuracy."
+          }
+        ],
+        "visual_intent": "Show rule money→BILLING beside deliberately conflicting demonstration I need a refund→ACCESS; clearly label Conflict test, not model result. Mark contradiction, then reveal two alternative example orderings and a test checklist. Do not invent responses or accuracy."
+      },
+      "audio_file": "mp3/beat-B11.mp3",
+      "source_refs": [
+        "S5",
+        "evidence/prompts.json"
+      ],
+      "actual_duration_s": 21.606667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B11.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T09:57:31"
+      },
+      "render_duration_s": 21.625
+    },
+    {
+      "beat_id": "B12",
+      "title": "Compare on Unseen Tickets",
+      "narration_text": "Build the comparison before choosing a winner. Use training data for fine-tuning and demonstration selection, development data to refine the setup, and a held-out test set for the final comparison. Use the same test tickets and label policy. Measure label accuracy, valid output format, latency, and token use. Keep the underlying model comparable, record decoding settings, and repeat randomized runs when needed.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 18.8,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B12_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Draw train, development and locked test partitions; examples for few-shot prompts come only from training pool."
+          },
+          {
+            "at": "spoken mechanism",
+            "event": "Reveal three rows instruction-only, few-shot, fine-tuned; columns label accuracy, format validity, latency, token use. All performance cells say Measure; no numeric leaderboard."
+          }
+        ],
+        "visual_intent": "Draw train, development and locked test partitions; examples for few-shot prompts come only from training pool. Reveal three rows instruction-only, few-shot, fine-tuned; columns label accuracy, format validity, latency, token use. All performance cells say Measure; no numeric leaderboard."
+      },
+      "audio_file": "mp3/beat-B12.mp3",
+      "source_refs": [
+        "S6"
+      ],
+      "actual_duration_s": 22.822667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B12.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T09:57:31"
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Training/development/test split is explained first; comparison table appears on the spoken Measure cue after midpoint. Reviewed revealed table at 85%; no undersized content."
+      },
+      "render_duration_s": 22.833333333333332
+    },
+    {
+      "beat_id": "B13",
+      "title": "Choose Based on the Failure",
+      "narration_text": "Choose based on the failure you observe. If the task is underspecified, improve the instructions. If examples communicate the pattern better, test a few-shot prompt. If a recurring task still misses your targets and you have suitable training data, evaluate fine-tuning. Include the work of maintaining data, training, and serving. There is no universal accuracy or cost ranking across these approaches.",
+      "tail_silence_s": 0.7,
+      "classification": "SHOW",
+      "estimated_duration_s": 21.6,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "lane": "manim",
+        "motion": "annotate",
+        "scene": "B13_Scene",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Animate decision branches from observed failures: unclear specification→improve instructions; hard-to-describe pattern→try representative examples; recurring gap with quality training data→evaluate fine-tuning."
+          },
+          {
+            "at": "spoken mechanism",
+            "event": "Add evaluation loop returning each branch to held-out checks. No winner badge, dollar estimates or speed claims."
+          }
+        ],
+        "visual_intent": "Animate decision branches from observed failures: unclear specification→improve instructions; hard-to-describe pattern→try representative examples; recurring gap with quality training data→evaluate fine-tuning. Add evaluation loop returning each branch to held-out checks. No winner badge, dollar estimates or speed claims."
+      },
+      "audio_file": "mp3/beat-B13.mp3",
+      "source_refs": [
+        "S1",
+        "S2",
+        "S4",
+        "S6"
+      ],
+      "actual_duration_s": 21.5,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B13.mp4",
+        "filled_by": "manim",
+        "at": "2026-10-23T09:57:31"
+      },
+      "render_duration_s": 21.5
+    },
+    {
+      "beat_id": "B14",
+      "title": "The Verdict",
+      "narration_text": "The distinction is now concrete. Prompt engineering designs the input. Few-shot in-context learning provides demonstrations within that input. Fine-tuning optimizes trainable parameters and saves the adaptation. You can combine all three. Start with a clear task and an evaluation, then choose the smallest intervention that actually meets your requirements.",
+      "tail_silence_s": 0.7,
+      "classification": "CARD",
+      "estimated_duration_s": 20.8,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "lane": "remotion",
+        "motion": "kinetic",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Reveal three short artifact lines: Design the input. Demonstrate in context. Train parameters."
+          },
+          {
+            "at": "spoken mechanism",
+            "event": "Add conclusion: Combine when useful; judge on held-out tasks. Keep composer identity conventions, no bottom-right footer."
+          }
+        ],
+        "visual_intent": "Reveal three short artifact lines: Design the input. Demonstrate in context. Train parameters. Add conclusion: Combine when useful; judge on held-out tasks. Keep composer identity conventions, no bottom-right footer.",
+        "remotion": {
+          "pattern": "ClaudeVerdictArtifact",
+          "props": {
+            "artifactTitle": "Adapting Language Models · The Verdict",
+            "artifactHeading": "Instruct. Demonstrate. Train.",
+            "brandLabel": "",
+            "artifactLines": [
+              "Design the input",
+              "Demonstrate in context",
+              "Train parameters",
+              "Judge on held-out tasks"
+            ],
+            "durationSeconds": 19.985333
+          },
+          "rendered": {
+            "out": "media/B14.mp4",
+            "at": "2026-10-23T00:34:29.184258+00:00"
+          }
+        }
+      },
+      "audio_file": "mp3/beat-B14.mp3",
+      "source_refs": [],
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "User requested older Claude verdict template; generous whitespace around four conclusions."
+      },
+      "actual_duration_s": 19.985333,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B14.mp4",
+        "filled_by": "remotion:ClaudeVerdictArtifact",
+        "at": "2026-10-23T09:57:31"
+      },
+      "render_duration_s": 20.0
+    },
+    {
+      "beat_id": "B15",
+      "title": "Your Turn",
+      "narration_text": "Build a ticket-routing comparison with an instruction-only prompt, a two-example prompt, and a supervised fine-tuning plan. Use the same labels. Propose a held-out evaluation and do not invent scores. That is your prompt. Check that the examples follow the written policy, the test cases stay separate, and the fine-tuning plan specifies the parameters to train. Then try the comparison on your own task.",
+      "tail_silence_s": 0.7,
+      "classification": "CARD",
+      "estimated_duration_s": 21.2,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "lane": "remotion",
+        "motion": "kinetic",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Type exact handoff prompt from narration into old-template composer with Your turn. Retain @sanjiv chip and rubric lines below."
+          },
+          {
+            "at": "spoken mechanism",
+            "event": "Reveal rubric: same policy / separate test set / no invented scores. Hold for reading."
+          }
+        ],
+        "visual_intent": "Type exact handoff prompt from narration into old-template composer with Your turn. Retain @sanjiv chip and rubric lines below. Reveal rubric: same policy / separate test set / no invented scores. Hold for reading.",
+        "remotion": {
+          "pattern": "ClaudeComposerAsk",
+          "props": {
+            "topic": "DATA SCIENCE · LANGUAGE MODELS",
+            "folderLabel": "@sanjiv",
+            "modelLabel": "Claude",
+            "effortLabel": "",
+            "largeText": true,
+            "greeting": "Your turn.",
+            "segment": "Adapting Language Models",
+            "command": "Build a ticket-routing comparison with an instruction-only prompt, a two-example prompt, and a supervised fine-tuning plan. Use the same labels. Propose a held-out evaluation and do not invent scores.",
+            "runningText": "paste this into Claude…",
+            "output": [
+              "CHECK → same label policy",
+              "SEPARATE → held-out test cases",
+              "REPORT → no invented scores"
+            ],
+            "durationSeconds": 21.542667
+          },
+          "rendered": {
+            "out": "media/B15.mp4",
+            "at": "2026-10-23T00:35:23.469476+00:00"
+          }
+        }
+      },
+      "audio_file": "mp3/beat-B15.mp3",
+      "source_refs": [],
+      "actual_duration_s": 21.542667,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B15.mp4",
+        "filled_by": "remotion:ClaudeComposerAsk",
+        "at": "2026-10-23T09:57:31"
+      },
+      "render_duration_s": 21.583333333333332
+    },
+    {
+      "beat_id": "B16",
+      "title": "Fine-Tuning vs Prompt Engineering vs In-Context Learning",
+      "narration_text": "Fine-tuning versus prompt engineering versus in-context learning. This is Sanjiv. Thanks for watching.",
+      "tail_silence_s": 1.5,
+      "classification": "CARD",
+      "estimated_duration_s": 3.2,
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "remotion",
+        "lane": "remotion",
+        "motion": "kinetic",
+        "show": [
+          {
+            "at": "entry",
+            "event": "Restate exact episode title across balanced serif lines; centered @sanjiv handle and older-template crisp mascot."
+          },
+          {
+            "at": "spoken mechanism",
+            "event": "No corner footer. No Liam. End with spoken title and Sanjiv."
+          }
+        ],
+        "visual_intent": "Restate exact episode title across balanced serif lines; centered @sanjiv handle and older-template crisp mascot. No corner footer. No Liam. End with spoken title and Sanjiv.",
+        "remotion": {
+          "pattern": "ClaudeTitleOutro",
+          "props": {
+            "title": "Fine-Tuning vs Prompt Engineering vs In-Context Learning",
+            "slug": "sanjiv-fine-tuning-prompt-engineering-in-context-learning",
+            "handle": "@sanjiv",
+            "mascotGap": 100,
+            "durationSeconds": 7.985333
+          },
+          "rendered": {
+            "out": "media/B16.mp4",
+            "at": "2026-10-23T00:35:44.394390+00:00"
+          }
+        }
+      },
+      "audio_file": "mp3/beat-B16.mp3",
+      "source_refs": [],
+      "actual_duration_s": 7.985333,
+      "audio_padding_applied": true,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B16.mp4",
+        "filled_by": "remotion:ClaudeTitleOutro",
+        "at": "2026-10-23T09:57:31"
+      },
+      "render_duration_s": 8.0
+    }
+  ]
+}

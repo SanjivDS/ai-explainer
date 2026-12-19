@@ -15,12 +15,16 @@ Retrospective estimates, made at the end of the period, of the time I spent on c
 | 28 Sep – 4 Oct | Finished the 4K re-renders of the earlier videos; re-uploaded #01–15 to Drive (3–4 Oct). | Bagging vs Boosting; XGBoost - Why It Works So Well; Feature Scaling: Standardization vs Normalization; PCA — Dimensionality Reduction Explained Visually; K-Means Clustering + Elbow Method; Entropy vs Gini Impurity; Cross-Validation — Why One Train/Test Split Isn't Enough; Confusion Matrix | #01–15 (4K re-upload) | Difficult concepts or substantial revisions | 26–28 | 26–28 |
 | 5–11 Oct | — | — | #16, #17 | Familiar concepts, fewer revisions | 18–21 | 18–21 |
 | 12–18 Oct | — | Class Imbalance — Why Accuracy Can Be Misleading; Data Leakage — The ML Mistake That Gives Fake-Good Results; Tokenization - How Machines Break Down Language; Word Embeddings - Word2Vec, GloVe & Semantic Similarity; Attention - Why It Changed NLP; Neural Networks - Forward Propagation Explained | #18, #19 | Study and several reviews | 22–25 | 22–25 |
-| 19–25 Oct | Review from Boopesh Mohanraj, after Class Imbalance. | Backpropagation - How Neural Networks Actually Learn; CNN vs RNN vs LSTM - When and Why to Use Each; Transformers - Encoder, Decoder & Self-Attention | #20 | Familiar concepts, fewer revisions | 18–21 | 18–21 |
+| 19–25 Oct | Review from Boopesh Mohanraj, after Class Imbalance. | Backpropagation - How Neural Networks Actually Learn; CNN vs RNN vs LSTM - When and Why to Use Each; Transformers - Encoder, Decoder & Self-Attention; How LLMs Generate Text - Next-Token Prediction; Fine-Tuning vs Prompt Engineering vs In-Context Learning; What Is RAG and Why Do LLMs Need It?; Embeddings + Vector Databases + Semantic Search; RAG Pipeline - Chunking → Retrieval → Context → Generation | #20 | Familiar concepts, fewer revisions | 18–21 | 18–21 |
 | 26 Oct – 1 Nov | — | — | #21, #22 | Difficult concepts or substantial revisions | 26–28 | 26–28 |
 | 2–8 Nov | Updated Sanjana on the mini-series and the Deep Dive plan for the series. | — | #23, #24 | Difficult concepts or substantial revisions | 26–28 | 26–28 |
 | 9–15 Nov | — | — | #25, #26 | CNN vs. RNN vs. LSTM: three architectures | 28–30 | 28–30 |
 | 16–22 Nov | — | — | #27 | Difficult concepts or substantial revisions | 26–28 | 26–28 |
-| **To date** | | | | | **348–386** | **348–386** |
+| 23–29 Nov | Reorganised the GitHub repository (reports, Frictional logs, hours); prepared the renewal report and agreement. | — | — | Not estimated | — | — |
+| 30 Nov – 6 Dec | — | — | #28, #29 | Study and several reviews | 22–25 | 22–25 |
+| 7–13 Dec | — | — | #30 | Familiar concepts, fewer revisions | 18–21 | 18–21 |
+| 14–20 Dec | — | — | #31, #32 | Study and several reviews | 22–25 | 22–25 |
+| **To date** | | | | | **410–457** | **410–457** |
 
 **STEM hrs** is research, diagrams, production, review and delivery for the week's explainers.
 
