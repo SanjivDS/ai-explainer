@@ -1,6 +1,6 @@
 # Process notes — Fine-Tuning vs Prompt Engineering vs In-Context Learning
 
-**Google Drive:** [Drive review folder](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (file link to be added)
+**Google Drive:** [Drive review folder](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (uploaded 5 Dec)
 **Status:** delivered to Drive for review
 **Resolution:** 3840×2160, 24 fps · **Runtime:** 5:39.5
 **Built:** 19–25 Oct (master built 23 Oct)

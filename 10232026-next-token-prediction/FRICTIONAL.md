@@ -2,7 +2,7 @@
 
 ## 2026-10-22 — one toy vocabulary, four decoding rules, and a trigger that didn't fire
 
-- **Drive:** [Drive review folder](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (file link to be added)
+- **Drive:** [Drive review folder](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (uploaded 3 Dec)
 - **Report:** [REPORT.md](REPORT.md)
 
 **What I was working on.** The second LLM video, following Transformers: how a

@@ -2,7 +2,7 @@
 
 ## 2026-10-24 — one question through four stages, and a chunk split that lost its condition
 
-- **Drive:** [Drive review folder](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (file link to be added)
+- **Drive:** [Drive review folder](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (uploaded 18 Dec)
 - **Report:** [REPORT.md](REPORT.md)
 
 **What I was working on.** The third RAG video: one question traced through the

@@ -3,7 +3,7 @@
 **Week:** 19–25 Oct
 **Type:** STEM / AI explainer — Deep Dive — RAG
 
-- **Drive:** [Drive review folder](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (file link to be added)
+- **Drive:** [Drive review folder](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (uploaded 16 Dec)
 - **Log:** [FRICTIONAL.md](FRICTIONAL.md)
 
 ## What it covers

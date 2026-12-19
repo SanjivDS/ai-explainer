@@ -1,6 +1,6 @@
 # Process notes — Embeddings + Vector Databases + Semantic Search
 
-**Google Drive:** [Drive review folder](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (file link to be added)
+**Google Drive:** [Drive review folder](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (uploaded 16 Dec)
 **Status:** delivered to Drive for review
 **Resolution:** 3840×2160, 24 fps · **Runtime:** 5:11.9
 **Built:** 19–25 Oct (master built 24 Oct)

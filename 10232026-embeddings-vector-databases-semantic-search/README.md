@@ -2,7 +2,7 @@
 
 - **Series:** Deep Dive — RAG
 - **Built:** 19–25 Oct (master built 24 Oct)
-- **Delivered:** [Drive review folder](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (file link to be added)
+- **Delivered:** [Drive review folder](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (uploaded 16 Dec)
 - **Master:** 3840×2160, 24 fps · 5:11.9
 
 | File | What it is |

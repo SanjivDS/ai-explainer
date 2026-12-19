@@ -2,7 +2,7 @@
 
 ## 2026-10-23 — a fictional lamp manual, a broken retrieval, and a title premise corrected
 
-- **Drive:** [Drive review folder](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (file link to be added)
+- **Drive:** [Drive review folder](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (uploaded 8 Dec)
 - **Report:** [REPORT.md](REPORT.md)
 
 **What I was working on.** The first RAG video: retrieval, augmentation and

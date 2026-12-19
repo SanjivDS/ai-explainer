@@ -2,7 +2,7 @@
 
 ## 2026-10-23 — three vectors, one cosine, and captions finished the next morning
 
-- **Drive:** [Drive review folder](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (file link to be added)
+- **Drive:** [Drive review folder](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (uploaded 16 Dec)
 - **Report:** [REPORT.md](REPORT.md)
 
 **What I was working on.** The second RAG video: embeddings, vector databases and

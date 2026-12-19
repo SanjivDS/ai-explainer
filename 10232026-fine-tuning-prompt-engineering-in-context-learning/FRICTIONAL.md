@@ -2,7 +2,7 @@
 
 ## 2026-10-22 — one ticket-routing task, three ways to change behavior, no invented scores
 
-- **Drive:** [Drive review folder](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (file link to be added)
+- **Drive:** [Drive review folder](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (uploaded 5 Dec)
 - **Report:** [REPORT.md](REPORT.md)
 
 **What I was working on.** The third LLM video: the difference between changing
