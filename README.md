@@ -45,7 +45,7 @@ Can an AI-assisted, audio-first pipeline produce accurate 4K STEM explainers at 
 | 2–8 Nov | — | [23 NLP-3 Attention](https://drive.google.com/file/d/1Bmz9_baTgAK8_1_6JqsUTcf3jhbN1xM0/view) (3 Nov), [24 DL-1 Forward Propagation](https://drive.google.com/file/d/1et1AAhBKixBxMH0R-7YwtEiE0oB_cShG/view) (6 Nov) | Updated Sanjana on the mini-series and the Deep Dive plan for the series. |
 | 9–15 Nov | — | [25 DL-2 Backpropagation](https://drive.google.com/file/d/1f_kycoVZQ6QvMcogdwsCwsxiOYfV-FSs/view) (10 Nov), [26 DL-3 CNN vs RNN vs LSTM](https://drive.google.com/file/d/1RxkUe1leAyT9_OjvVmeXjtJTeAIthLAo/view) (12 Nov) |  |
 | 16–22 Nov | — | [27 LLM-1 Transformers](https://drive.google.com/file/d/1gQySl8qB8U3hszwgTdC9jUZFXjiJ_ou2/view) (20 Nov) |  |
-| 23–29 Nov | — | — |  |
+| 23–29 Nov | — | — | Reorganised the GitHub repository (reports, Frictional logs, hours); prepared the renewal report and agreement. |
 | 30 Nov – 6 Dec | — | [28 LLM-2 Next-Token Prediction](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (3 Dec), [29 LLM-3 Fine-Tuning vs Prompt Engineering vs ICL](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (5 Dec) |  |
 | 7–13 Dec | — | [30 RAG-1 What Is RAG](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (8 Dec) |  |
 | 14–20 Dec | — | [31 RAG-2 Embeddings + Vector Databases](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (16 Dec), [32 RAG-3 RAG Pipeline](https://drive.google.com/drive/folders/1baua7IlhIQ1cUQgkPel5fMejPyXGbG-S) (18 Dec) |  |

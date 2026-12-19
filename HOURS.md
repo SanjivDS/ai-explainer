@@ -20,7 +20,7 @@ Retrospective estimates, made at the end of the period, of the time I spent on c
 | 2–8 Nov | Updated Sanjana on the mini-series and the Deep Dive plan for the series. | — | #23, #24 | Difficult concepts or substantial revisions | 26–28 | 26–28 |
 | 9–15 Nov | — | — | #25, #26 | CNN vs. RNN vs. LSTM: three architectures | 28–30 | 28–30 |
 | 16–22 Nov | — | — | #27 | Difficult concepts or substantial revisions | 26–28 | 26–28 |
-| 23–29 Nov | — | — | — | Not estimated | — | — |
+| 23–29 Nov | Reorganised the GitHub repository (reports, Frictional logs, hours); prepared the renewal report and agreement. | — | — | Not estimated | — | — |
 | 30 Nov – 6 Dec | — | — | #28, #29 | Study and several reviews | 22–25 | 22–25 |
 | 7–13 Dec | — | — | #30 | Familiar concepts, fewer revisions | 18–21 | 18–21 |
 | 14–20 Dec | — | — | #31, #32 | Study and several reviews | 22–25 | 22–25 |
